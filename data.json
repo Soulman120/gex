@@ -1,6 +1,6 @@
 {
-  "updated": 1798844032.565437,
-  "elapsed": 3.2,
+  "updated": 1798846119.9093378,
+  "elapsed": 5.1,
   "views": [
     "total",
     "d0",
@@ -17,29 +17,39 @@
           "view": "total",
           "source": "Deribit option chain (live OI + IV)",
           "unit": "USD",
-          "spot_str": "47,533",
+          "spot_str": "47,129",
           "regime": "NEGATIVE",
           "regime_label": "NEGATIVE · accelerate",
-          "flip_str": "48,178",
-          "flip_pct_str": "+1.36%",
+          "flip_str": "48,174",
+          "flip_pct_str": "+2.22%",
           "cw_str": "50,000",
-          "cw_pct_str": "+5.19%",
+          "cw_pct_str": "+6.09%",
           "pw_str": "50,000",
-          "pw_pct_str": "+5.19%",
-          "gex_str": "-$5.9M",
+          "pw_pct_str": "+6.09%",
+          "gex_str": "-$8.6M",
           "pc_str": "1.30",
-          "oi_str": "324,908",
+          "oi_str": "324,954",
           "readout": [
             "Dealers are SHORT gamma (price below flip): they BUY rallies and SELL dips → price is ACCELERATED. Expect runs THROUGH the walls, stop-hunts and trend continuation until the flip is reclaimed.",
-            "Flip (zero-gamma): 48,178 — 1.36% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 50,000 (+5.19%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
-            "Put wall 50,000 (+5.19%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
-            "→ Nearest dealer intervention zone: CALL WALL at 50,000 (+5.19%)."
+            "Flip (zero-gamma): 48,174 — 2.22% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 50,000 (+6.09%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
+            "Put wall 50,000 (+6.09%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
+            "→ Nearest dealer intervention zone: CALL WALL at 50,000 (+6.09%)."
           ],
-          "spot_native": 47532.58,
-          "flip_native": 48178.452319232805,
+          "spot_native": 47129.4,
+          "flip_native": 48173.66032366689,
           "bin_step": 250.0,
           "bins": [
+            {
+              "label": "41,375",
+              "gex": 0.0,
+              "cum": 0.0
+            },
+            {
+              "label": "41,625",
+              "gex": 0.0,
+              "cum": 0.0
+            },
             {
               "label": "41,875",
               "gex": 0.0,
@@ -47,241 +57,236 @@
             },
             {
               "label": "42,125",
-              "gex": -5716518.579346684,
-              "cum": -5716518.579346684
+              "gex": -5884538.063615034,
+              "cum": -5884538.063615034
             },
             {
               "label": "42,375",
               "gex": 0.0,
-              "cum": -5716518.579346684
+              "cum": -5884538.063615034
             },
             {
               "label": "42,625",
               "gex": 0.0,
-              "cum": -5716518.579346684
+              "cum": -5884538.063615034
             },
             {
               "label": "42,875",
               "gex": 0.0,
-              "cum": -5716518.579346684
+              "cum": -5884538.063615034
             },
             {
               "label": "43,125",
-              "gex": -1605167.154212444,
-              "cum": -7321685.733559128
+              "gex": -1682748.0820044794,
+              "cum": -7567286.1456195135
             },
             {
               "label": "43,375",
               "gex": 0.0,
-              "cum": -7321685.733559128
+              "cum": -7567286.1456195135
             },
             {
               "label": "43,625",
               "gex": 0.0,
-              "cum": -7321685.733559128
+              "cum": -7567286.1456195135
             },
             {
               "label": "43,875",
               "gex": 0.0,
-              "cum": -7321685.733559128
+              "cum": -7567286.1456195135
             },
             {
               "label": "44,125",
-              "gex": -3145873.886202145,
-              "cum": -10467559.619761273
+              "gex": -3269797.6512682284,
+              "cum": -10837083.796887742
             },
             {
               "label": "44,375",
               "gex": 0.0,
-              "cum": -10467559.619761273
+              "cum": -10837083.796887742
             },
             {
               "label": "44,625",
               "gex": 0.0,
-              "cum": -10467559.619761273
+              "cum": -10837083.796887742
             },
             {
               "label": "44,875",
               "gex": 0.0,
-              "cum": -10467559.619761273
+              "cum": -10837083.796887742
             },
             {
               "label": "45,125",
-              "gex": -4443695.0672532525,
-              "cum": -14911254.687014526
+              "gex": -4530327.850945262,
+              "cum": -15367411.647833005
             },
             {
               "label": "45,375",
               "gex": 0.0,
-              "cum": -14911254.687014526
+              "cum": -15367411.647833005
             },
             {
               "label": "45,625",
               "gex": 0.0,
-              "cum": -14911254.687014526
+              "cum": -15367411.647833005
             },
             {
               "label": "45,875",
               "gex": 0.0,
-              "cum": -14911254.687014526
+              "cum": -15367411.647833005
             },
             {
               "label": "46,125",
-              "gex": -5526117.28543334,
-              "cum": -20437371.972447865
+              "gex": -5645635.352644017,
+              "cum": -21013047.000477023
             },
             {
               "label": "46,375",
               "gex": 0.0,
-              "cum": -20437371.972447865
+              "cum": -21013047.000477023
             },
             {
               "label": "46,625",
-              "gex": -206003.5101097782,
-              "cum": -20643375.482557643
+              "gex": -257681.1802757129,
+              "cum": -21270728.180752736
             },
             {
               "label": "46,875",
               "gex": 0.0,
-              "cum": -20643375.482557643
+              "cum": -21270728.180752736
             },
             {
               "label": "47,125",
-              "gex": -1618444.1546567061,
-              "cum": -22261819.637214348
+              "gex": -1683081.8809124262,
+              "cum": -22953810.061665162
             },
             {
               "label": "47,375",
               "gex": 0.0,
-              "cum": -22261819.637214348
+              "cum": -22953810.061665162
             },
             {
               "label": "47,625",
-              "gex": -838719.3628001104,
-              "cum": -23100539.000014458
+              "gex": -838047.098131217,
+              "cum": -23791857.15979638
             },
             {
               "label": "47,875",
               "gex": 0.0,
-              "cum": -23100539.000014458
+              "cum": -23791857.15979638
             },
             {
               "label": "48,125",
-              "gex": -3960423.7886999003,
-              "cum": -27060962.788714357
+              "gex": -3648346.526777259,
+              "cum": -27440203.68657364
             },
             {
               "label": "48,375",
               "gex": 0.0,
-              "cum": -27060962.788714357
+              "cum": -27440203.68657364
             },
             {
               "label": "48,625",
-              "gex": -1201672.1558205474,
-              "cum": -28262634.944534905
+              "gex": -797789.8402676877,
+              "cum": -28237993.526841328
             },
             {
               "label": "48,875",
               "gex": 0.0,
-              "cum": -28262634.944534905
+              "cum": -28237993.526841328
             },
             {
               "label": "49,125",
-              "gex": -1374344.1586293336,
-              "cum": -29636979.10316424
+              "gex": -1045084.382801353,
+              "cum": -29283077.90964268
             },
             {
               "label": "49,375",
               "gex": 0.0,
-              "cum": -29636979.10316424
+              "cum": -29283077.90964268
             },
             {
               "label": "49,625",
-              "gex": 123434.57629729336,
-              "cum": -29513544.526866946
+              "gex": 94785.95076044448,
+              "cum": -29188291.95888224
             },
             {
               "label": "49,875",
               "gex": 0.0,
-              "cum": -29513544.526866946
+              "cum": -29188291.95888224
             },
             {
               "label": "50,125",
-              "gex": 60971.808172446545,
-              "cum": -29452572.7186945
+              "gex": -197242.37877696665,
+              "cum": -29385534.337659206
             },
             {
               "label": "50,375",
               "gex": 0.0,
-              "cum": -29452572.7186945
+              "cum": -29385534.337659206
             },
             {
               "label": "50,625",
-              "gex": 164765.5681747971,
-              "cum": -29287807.150519703
+              "gex": 96662.87067779322,
+              "cum": -29288871.466981415
             },
             {
               "label": "50,875",
               "gex": 0.0,
-              "cum": -29287807.150519703
+              "cum": -29288871.466981415
             },
             {
               "label": "51,125",
-              "gex": 1143226.1513082588,
-              "cum": -28144580.999211445
+              "gex": 995454.919780999,
+              "cum": -28293416.547200415
             },
             {
               "label": "51,375",
               "gex": 0.0,
-              "cum": -28144580.999211445
+              "cum": -28293416.547200415
             },
             {
               "label": "51,625",
-              "gex": 138908.67584629697,
-              "cum": -28005672.32336515
+              "gex": 103229.05844749264,
+              "cum": -28190187.488752924
             },
             {
               "label": "51,875",
               "gex": 0.0,
-              "cum": -28005672.32336515
+              "cum": -28190187.488752924
             },
             {
               "label": "52,125",
-              "gex": 5512100.378465727,
-              "cum": -22493571.94489942
+              "gex": 5190580.38718949,
+              "cum": -22999607.101563435
             },
             {
               "label": "52,375",
               "gex": 0.0,
-              "cum": -22493571.94489942
+              "cum": -22999607.101563435
             },
             {
               "label": "52,625",
-              "gex": 14837.927647385015,
-              "cum": -22478734.017252035
+              "gex": 11330.686621921635,
+              "cum": -22988276.414941512
             },
             {
               "label": "52,875",
               "gex": 0.0,
-              "cum": -22478734.017252035
-            },
-            {
-              "label": "53,125",
-              "gex": 1064039.620420647,
-              "cum": -21414694.39683139
+              "cum": -22988276.414941512
             }
           ],
           "vlines": [
             {
-              "v": 47532.58,
+              "v": 47129.4,
               "color": "#ffffff",
-              "label": "SPOT 47,533",
+              "label": "SPOT 47,129",
               "dash": []
             },
             {
-              "v": 48178.452319232805,
+              "v": 48173.66032366689,
               "color": "#ff9800",
-              "label": "FLIP 48,178",
+              "label": "FLIP 48,174",
               "dash": [
                 6,
                 4
@@ -309,139 +314,139 @@
           "top_strikes": [
             {
               "k_str": "42,000",
-              "c_str": "$218.7K",
-              "p_str": "-$5.9M",
-              "net_str": "-$5.7M",
+              "c_str": "$222.8K",
+              "p_str": "-$6.1M",
+              "net_str": "-$5.9M",
               "oi_str": "9,881"
             },
             {
               "k_str": "46,000",
               "c_str": "$1.1M",
-              "p_str": "-$6.6M",
-              "net_str": "-$5.5M",
+              "p_str": "-$6.8M",
+              "net_str": "-$5.6M",
               "oi_str": "6,815"
             },
             {
               "k_str": "52,000",
-              "c_str": "$7.2M",
+              "c_str": "$6.9M",
               "p_str": "-$1.7M",
-              "net_str": "$5.5M",
+              "net_str": "$5.2M",
               "oi_str": "9,865"
             },
             {
               "k_str": "45,000",
               "c_str": "$2.6M",
-              "p_str": "-$7.1M",
-              "net_str": "-$4.4M",
-              "oi_str": "12,171"
+              "p_str": "-$7.2M",
+              "net_str": "-$4.5M",
+              "oi_str": "12,174"
             },
             {
               "k_str": "48,000",
-              "c_str": "$4.2M",
-              "p_str": "-$8.1M",
-              "net_str": "-$4.0M",
-              "oi_str": "15,924"
+              "c_str": "$4.1M",
+              "p_str": "-$7.7M",
+              "net_str": "-$3.6M",
+              "oi_str": "15,926"
             },
             {
               "k_str": "44,000",
-              "c_str": "$622.3K",
-              "p_str": "-$3.8M",
-              "net_str": "-$3.1M",
-              "oi_str": "5,441"
+              "c_str": "$629.3K",
+              "p_str": "-$3.9M",
+              "net_str": "-$3.3M",
+              "oi_str": "5,447"
             },
             {
               "k_str": "47,000",
               "c_str": "$1.9M",
-              "p_str": "-$3.5M",
-              "net_str": "-$1.6M",
-              "oi_str": "3,621"
+              "p_str": "-$3.6M",
+              "net_str": "-$1.7M",
+              "oi_str": "3,618"
             },
             {
               "k_str": "43,000",
-              "c_str": "$304.4K",
-              "p_str": "-$1.9M",
-              "net_str": "-$1.6M",
+              "c_str": "$310.9K",
+              "p_str": "-$2.0M",
+              "net_str": "-$1.7M",
               "oi_str": "2,532"
             },
             {
               "k_str": "54,000",
-              "c_str": "$2.7M",
-              "p_str": "-$1.3M",
-              "net_str": "$1.4M",
+              "c_str": "$2.5M",
+              "p_str": "-$1.2M",
+              "net_str": "$1.3M",
               "oi_str": "5,381"
             },
             {
               "k_str": "49,000",
-              "c_str": "$1.9M",
-              "p_str": "-$3.3M",
-              "net_str": "-$1.4M",
-              "oi_str": "3,219"
+              "c_str": "$1.8M",
+              "p_str": "-$2.9M",
+              "net_str": "-$1.0M",
+              "oi_str": "3,225"
             }
           ],
           "expiries": [
             {
               "exp": "2027-01-02",
-              "gex_str": "-$3.7M",
-              "oi_str": "2,077",
-              "share_str": "20%"
+              "gex_str": "-$3.2M",
+              "oi_str": "2,079",
+              "share_str": "17%"
             },
             {
               "exp": "2027-01-03",
-              "gex_str": "-$1.0M",
-              "oi_str": "1,453",
-              "share_str": "6%"
+              "gex_str": "-$1.1M",
+              "oi_str": "1,456",
+              "share_str": "5%"
             },
             {
               "exp": "2027-01-04",
-              "gex_str": "-$453.2K",
+              "gex_str": "-$518.3K",
               "oi_str": "739",
-              "share_str": "2%"
+              "share_str": "3%"
             },
             {
               "exp": "2027-01-05",
-              "gex_str": "-$41.4K",
-              "oi_str": "107",
+              "gex_str": "-$53.5K",
+              "oi_str": "114",
               "share_str": "0%"
             },
             {
               "exp": "2027-01-08",
-              "gex_str": "-$2.1M",
-              "oi_str": "12,341",
-              "share_str": "11%"
+              "gex_str": "-$3.0M",
+              "oi_str": "12,342",
+              "share_str": "15%"
             },
             {
               "exp": "2027-01-15",
-              "gex_str": "-$948.9K",
+              "gex_str": "-$1.2M",
               "oi_str": "6,225",
-              "share_str": "5%"
+              "share_str": "6%"
             },
             {
               "exp": "2027-01-22",
-              "gex_str": "-$524.4K",
-              "oi_str": "751",
+              "gex_str": "-$526.9K",
+              "oi_str": "752",
               "share_str": "3%"
             },
             {
               "exp": "2027-01-29",
-              "gex_str": "-$1.0M",
-              "oi_str": "87,575",
-              "share_str": "6%"
+              "gex_str": "-$2.0M",
+              "oi_str": "87,585",
+              "share_str": "10%"
             },
             {
               "exp": "2027-02-26",
-              "gex_str": "$1.6M",
-              "oi_str": "30,581",
-              "share_str": "9%"
+              "gex_str": "$1.3M",
+              "oi_str": "30,601",
+              "share_str": "7%"
             },
             {
               "exp": "2027-03-26",
-              "gex_str": "$4.5M",
-              "oi_str": "97,125",
-              "share_str": "25%"
+              "gex_str": "$4.1M",
+              "oi_str": "97,128",
+              "share_str": "21%"
             },
             {
               "exp": "2027-06-25",
-              "gex_str": "-$1.1M",
+              "gex_str": "-$1.2M",
               "oi_str": "41,808",
               "share_str": "6%"
             },
@@ -453,95 +458,95 @@
             },
             {
               "exp": "2027-12-31",
-              "gex_str": "$36.7K",
+              "gex_str": "$36.2K",
               "oi_str": "212",
               "share_str": "0%"
             }
           ],
-          "_spot": 47532.58,
-          "_flip": 48178.452319232805,
+          "_spot": 47129.4,
+          "_flip": 48173.66032366689,
           "_cw": 50000.0,
           "_pw": 50000.0,
-          "_net_gex": -5851720.3326401245,
-          "_pc": 1.2974893666670202,
-          "_oi": 324907.5,
+          "_net_gex": -8586397.666055052,
+          "_pc": 1.2972066952220511,
+          "_oi": 324953.9,
           "_readout": [
             "Dealers are SHORT gamma (price below flip): they BUY rallies and SELL dips → price is ACCELERATED. Expect runs THROUGH the walls, stop-hunts and trend continuation until the flip is reclaimed.",
-            "Flip (zero-gamma): 48,178 — 1.36% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 50,000 (+5.19%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
-            "Put wall 50,000 (+5.19%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
-            "→ Nearest dealer intervention zone: CALL WALL at 50,000 (+5.19%)."
+            "Flip (zero-gamma): 48,174 — 2.22% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 50,000 (+6.09%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
+            "Put wall 50,000 (+6.09%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
+            "→ Nearest dealer intervention zone: CALL WALL at 50,000 (+6.09%)."
           ],
           "_top": [
             [
               42000.0,
-              218747.5138873822,
-              -5935266.093234066,
-              -5716518.579346684,
+              222795.9438172625,
+              -6107334.007432297,
+              -5884538.063615034,
               9881.0
             ],
             [
               46000.0,
-              1119934.696872814,
-              -6646051.982306153,
-              -5526117.28543334,
+              1120034.8675721579,
+              -6765670.220216175,
+              -5645635.352644017,
               6814.600000000001
             ],
             [
               52000.0,
-              7222030.42704754,
-              -1709930.0485818135,
-              5512100.378465727,
-              9864.500000000002
+              6857541.278781545,
+              -1666960.8915920544,
+              5190580.38718949,
+              9864.600000000002
             ],
             [
               45000.0,
-              2616248.918094908,
-              -7059943.985348159,
-              -4443695.0672532525,
-              12171.300000000001
+              2636662.115381057,
+              -7166989.966326321,
+              -4530327.850945262,
+              12174.5
             ],
             [
               48000.0,
-              4152678.763865133,
-              -8113102.552565033,
-              -3960423.7886999003,
-              15923.8
+              4077154.7614342347,
+              -7725501.288211495,
+              -3648346.526777259,
+              15926.3
             ],
             [
               44000.0,
-              622303.6963824963,
-              -3768177.582584642,
-              -3145873.886202145,
-              5440.700000000001
+              629327.3281495575,
+              -3899124.979417785,
+              -3269797.6512682284,
+              5446.8
             ],
             [
               47000.0,
-              1879567.7619787892,
-              -3498011.9166354956,
-              -1618444.1546567061,
-              3620.7
+              1869507.570798799,
+              -3552589.451711225,
+              -1683081.8809124262,
+              3617.6000000000004
             ],
             [
               43000.0,
-              304440.97675011936,
-              -1909608.1309625637,
-              -1605167.154212444,
+              310891.1834296994,
+              -1993639.2654341785,
+              -1682748.0820044794,
               2532.0
             ],
             [
               54000.0,
-              2682139.4302724926,
-              -1268710.1670602986,
-              1413429.263212193,
-              5380.600000000001
+              2536468.286993973,
+              -1226882.0308207024,
+              1309586.2561732703,
+              5381.2
             ],
             [
               49000.0,
-              1919708.0048754357,
-              -3294052.163504769,
-              -1374344.1586293336,
-              3218.9999999999995
+              1812706.267100576,
+              -2857790.6499019284,
+              -1045084.382801353,
+              3225.3999999999996
             ]
           ]
         },
@@ -551,30 +556,40 @@
           "view": "d0",
           "source": "Deribit option chain (live OI + IV)",
           "unit": "USD",
-          "spot_str": "47,533",
+          "spot_str": "47,129",
           "regime": "NEGATIVE",
           "regime_label": "NEGATIVE · accelerate",
-          "flip_str": "49,471",
-          "flip_pct_str": "+4.08%",
+          "flip_str": "49,484",
+          "flip_pct_str": "+5.00%",
           "cw_str": "50,000",
-          "cw_pct_str": "+5.19%",
+          "cw_pct_str": "+6.09%",
           "pw_str": "48,000",
-          "pw_pct_str": "+0.98%",
-          "gex_str": "-$3.7M",
+          "pw_pct_str": "+1.85%",
+          "gex_str": "-$3.2M",
           "pc_str": "1.06",
-          "oi_str": "2,077",
+          "oi_str": "2,080",
           "readout": [
             "Dealers are SHORT gamma (price below flip): they BUY rallies and SELL dips → price is ACCELERATED. Expect runs THROUGH the walls, stop-hunts and trend continuation until the flip is reclaimed.",
             "0DTE window: this gamma DECAYS to zero at expiry — strongest at the open, gone by the close (charm). Levels move fast; re-check every hour.",
-            "Flip (zero-gamma): 49,471 — 4.08% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 50,000 (+5.19%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
-            "Put wall 48,000 (+0.98%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
-            "→ Nearest dealer intervention zone: PUT WALL at 48,000 (+0.98%)."
+            "Flip (zero-gamma): 49,484 — 5.00% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 50,000 (+6.09%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
+            "Put wall 48,000 (+1.85%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
+            "→ Nearest dealer intervention zone: PUT WALL at 48,000 (+1.85%)."
           ],
-          "spot_native": 47532.58,
-          "flip_native": 49470.88167996408,
+          "spot_native": 47129.4,
+          "flip_native": 49483.6043211713,
           "bin_step": 250.0,
           "bins": [
+            {
+              "label": "41,375",
+              "gex": 0.0,
+              "cum": 0.0
+            },
+            {
+              "label": "41,625",
+              "gex": 0.0,
+              "cum": 0.0
+            },
             {
               "label": "41,875",
               "gex": 0.0,
@@ -602,221 +617,216 @@
             },
             {
               "label": "43,125",
-              "gex": -18935.14797957507,
-              "cum": -18935.14797957507
+              "gex": -25648.653231952503,
+              "cum": -25648.653231952503
             },
             {
               "label": "43,375",
               "gex": 0.0,
-              "cum": -18935.14797957507
+              "cum": -25648.653231952503
             },
             {
               "label": "43,625",
               "gex": 0.0,
-              "cum": -18935.14797957507
+              "cum": -25648.653231952503
             },
             {
               "label": "43,875",
               "gex": 0.0,
-              "cum": -18935.14797957507
+              "cum": -25648.653231952503
             },
             {
               "label": "44,125",
-              "gex": -5438.977605952044,
-              "cum": -24374.125585527116
+              "gex": -6856.764820269315,
+              "cum": -32505.41805222182
             },
             {
               "label": "44,375",
               "gex": 0.0,
-              "cum": -24374.125585527116
+              "cum": -32505.41805222182
             },
             {
               "label": "44,625",
               "gex": 0.0,
-              "cum": -24374.125585527116
+              "cum": -32505.41805222182
             },
             {
               "label": "44,875",
               "gex": 0.0,
-              "cum": -24374.125585527116
+              "cum": -32505.41805222182
             },
             {
               "label": "45,125",
-              "gex": -23022.551158234404,
-              "cum": -47396.67674376152
+              "gex": -30482.940189511046,
+              "cum": -62988.358241732865
             },
             {
               "label": "45,375",
               "gex": 0.0,
-              "cum": -47396.67674376152
+              "cum": -62988.358241732865
             },
             {
               "label": "45,625",
               "gex": 0.0,
-              "cum": -47396.67674376152
+              "cum": -62988.358241732865
             },
             {
               "label": "45,875",
               "gex": 0.0,
-              "cum": -47396.67674376152
+              "cum": -62988.358241732865
             },
             {
               "label": "46,125",
-              "gex": -113544.73506701019,
-              "cum": -160941.4118107717
+              "gex": -149441.11854735127,
+              "cum": -212429.47678908415
             },
             {
               "label": "46,375",
               "gex": 0.0,
-              "cum": -160941.4118107717
+              "cum": -212429.47678908415
             },
             {
               "label": "46,625",
-              "gex": -206003.5101097782,
-              "cum": -366944.92192054994
+              "gex": -257681.1802757129,
+              "cum": -470110.657064797
             },
             {
               "label": "46,875",
               "gex": 0.0,
-              "cum": -366944.92192054994
+              "cum": -470110.657064797
             },
             {
               "label": "47,125",
-              "gex": -616699.8489775775,
-              "cum": -983644.7708981275
+              "gex": -668404.6198857825,
+              "cum": -1138515.2769505796
             },
             {
               "label": "47,375",
               "gex": 0.0,
-              "cum": -983644.7708981275
+              "cum": -1138515.2769505796
             },
             {
               "label": "47,625",
-              "gex": -574348.9372068709,
-              "cum": -1557993.7081049983
+              "gex": -582765.8377571519,
+              "cum": -1721281.1147077316
             },
             {
               "label": "47,875",
               "gex": 0.0,
-              "cum": -1557993.7081049983
+              "cum": -1721281.1147077316
             },
             {
               "label": "48,125",
-              "gex": -1114748.368988889,
-              "cum": -2672742.077093887
+              "gex": -872517.6852191552,
+              "cum": -2593798.799926887
             },
             {
               "label": "48,375",
               "gex": 0.0,
-              "cum": -2672742.077093887
+              "cum": -2593798.799926887
             },
             {
               "label": "48,625",
-              "gex": -943387.0784958391,
-              "cum": -3616129.1555897263
+              "gex": -579783.3927153774,
+              "cum": -3173582.192642264
             },
             {
               "label": "48,875",
               "gex": 0.0,
-              "cum": -3616129.1555897263
+              "cum": -3173582.192642264
             },
             {
               "label": "49,125",
-              "gex": -326747.43305530195,
-              "cum": -3942876.5886450284
+              "gex": -168337.61503455276,
+              "cum": -3341919.807676817
             },
             {
               "label": "49,375",
               "gex": 0.0,
-              "cum": -3942876.5886450284
+              "cum": -3341919.807676817
             },
             {
               "label": "49,625",
-              "gex": -12720.027141831131,
-              "cum": -3955596.6157868598
+              "gex": -6278.418859774152,
+              "cum": -3348198.226536591
             },
             {
               "label": "49,875",
               "gex": 0.0,
-              "cum": -3955596.6157868598
+              "cum": -3348198.226536591
             },
             {
               "label": "50,125",
-              "gex": 131133.20744033848,
-              "cum": -3824463.408346521
+              "gex": 75713.65331295884,
+              "cum": -3272484.5732236323
             },
             {
               "label": "50,375",
               "gex": 0.0,
-              "cum": -3824463.408346521
+              "cum": -3272484.5732236323
             },
             {
               "label": "50,625",
-              "gex": 95581.59424158937,
-              "cum": -3728881.814104932
+              "gex": 38693.58333349232,
+              "cum": -3233790.98989014
             },
             {
               "label": "50,875",
               "gex": 0.0,
-              "cum": -3728881.814104932
+              "cum": -3233790.98989014
             },
             {
               "label": "51,125",
-              "gex": 29241.47477992194,
-              "cum": -3699640.33932501
+              "gex": 11866.642996882769,
+              "cum": -3221924.3468932575
             },
             {
               "label": "51,375",
               "gex": 0.0,
-              "cum": -3699640.33932501
+              "cum": -3221924.3468932575
             },
             {
               "label": "51,625",
-              "gex": 10984.423367222338,
-              "cum": -3688655.9159577875
+              "gex": 3808.297601867189,
+              "cum": -3218116.0492913905
             },
             {
               "label": "51,875",
               "gex": 0.0,
-              "cum": -3688655.9159577875
+              "cum": -3218116.0492913905
             },
             {
               "label": "52,125",
-              "gex": 8280.104766389533,
-              "cum": -3680375.811191398
+              "gex": 2499.2728411046432,
+              "cum": -3215616.7764502857
             },
             {
               "label": "52,375",
               "gex": 0.0,
-              "cum": -3680375.811191398
+              "cum": -3215616.7764502857
             },
             {
               "label": "52,625",
-              "gex": 1089.9272427605958,
-              "cum": -3679285.8839486376
+              "gex": 279.93792052468524,
+              "cum": -3215336.838529761
             },
             {
               "label": "52,875",
               "gex": 0.0,
-              "cum": -3679285.8839486376
-            },
-            {
-              "label": "53,125",
-              "gex": 1583.4382574864146,
-              "cum": -3677702.445691151
+              "cum": -3215336.838529761
             }
           ],
           "vlines": [
             {
-              "v": 47532.58,
+              "v": 47129.4,
               "color": "#ffffff",
-              "label": "SPOT 47,533",
+              "label": "SPOT 47,129",
               "dash": []
             },
             {
-              "v": 49470.88167996408,
+              "v": 49483.6043211713,
               "color": "#ff9800",
-              "label": "FLIP 49,471",
+              "label": "FLIP 49,484",
               "dash": [
                 6,
                 4
@@ -844,168 +854,168 @@
           "top_strikes": [
             {
               "k_str": "48,000",
-              "c_str": "$111.4K",
-              "p_str": "-$1.2M",
-              "net_str": "-$1.1M",
-              "oi_str": "168"
-            },
-            {
-              "k_str": "48,500",
-              "c_str": "$132.8K",
-              "p_str": "-$1.1M",
-              "net_str": "-$943.4K",
-              "oi_str": "212"
+              "c_str": "$85.8K",
+              "p_str": "-$958.3K",
+              "net_str": "-$872.5K",
+              "oi_str": "170"
             },
             {
               "k_str": "47,000",
               "c_str": "$0",
-              "p_str": "-$616.7K",
-              "net_str": "-$616.7K",
-              "oi_str": "91"
+              "p_str": "-$668.4K",
+              "net_str": "-$668.4K",
+              "oi_str": "88"
             },
             {
               "k_str": "47,500",
               "c_str": "$0",
-              "p_str": "-$574.3K",
-              "net_str": "-$574.3K",
-              "oi_str": "70"
+              "p_str": "-$582.8K",
+              "net_str": "-$582.8K",
+              "oi_str": "74"
             },
             {
-              "k_str": "49,000",
-              "c_str": "$116.9K",
-              "p_str": "-$443.7K",
-              "net_str": "-$326.7K",
-              "oi_str": "174"
+              "k_str": "48,500",
+              "c_str": "$81.7K",
+              "p_str": "-$661.5K",
+              "net_str": "-$579.8K",
+              "oi_str": "212"
             },
             {
               "k_str": "46,500",
               "c_str": "$0",
-              "p_str": "-$206.0K",
-              "net_str": "-$206.0K",
+              "p_str": "-$257.7K",
+              "net_str": "-$257.7K",
               "oi_str": "42"
             },
             {
-              "k_str": "50,000",
-              "c_str": "$161.7K",
-              "p_str": "-$30.6K",
-              "net_str": "$131.1K",
-              "oi_str": "206"
+              "k_str": "49,000",
+              "c_str": "$61.3K",
+              "p_str": "-$229.7K",
+              "net_str": "-$168.3K",
+              "oi_str": "174"
             },
             {
               "k_str": "46,000",
-              "c_str": "$1.0K",
-              "p_str": "-$114.6K",
-              "net_str": "-$113.5K",
+              "c_str": "$1.4K",
+              "p_str": "-$150.8K",
+              "net_str": "-$149.4K",
               "oi_str": "33"
             },
             {
+              "k_str": "50,000",
+              "c_str": "$93.7K",
+              "p_str": "-$18.0K",
+              "net_str": "$75.7K",
+              "oi_str": "206"
+            },
+            {
               "k_str": "50,500",
-              "c_str": "$103.2K",
-              "p_str": "-$7.6K",
-              "net_str": "$95.6K",
+              "c_str": "$41.8K",
+              "p_str": "-$3.1K",
+              "net_str": "$38.7K",
               "oi_str": "192"
             },
             {
-              "k_str": "51,000",
-              "c_str": "$63.6K",
-              "p_str": "-$34.3K",
-              "net_str": "$29.2K",
-              "oi_str": "231"
+              "k_str": "45,000",
+              "c_str": "$0",
+              "p_str": "-$30.5K",
+              "net_str": "-$30.5K",
+              "oi_str": "14"
             }
           ],
           "expiries": [
             {
               "exp": "2027-01-02",
-              "gex_str": "-$3.7M",
-              "oi_str": "2,077",
+              "gex_str": "-$3.2M",
+              "oi_str": "2,079",
               "share_str": "100%"
             }
           ],
-          "_spot": 47532.58,
-          "_flip": 49470.88167996408,
+          "_spot": 47129.4,
+          "_flip": 49483.6043211713,
           "_cw": 50000.0,
           "_pw": 48000.0,
-          "_net_gex": -3677657.261060436,
-          "_pc": 1.0615445701806632,
-          "_oi": 2076.8,
+          "_net_gex": -3214993.016734942,
+          "_pc": 1.0587070587070588,
+          "_oi": 2079.5,
           "_readout": [
             "Dealers are SHORT gamma (price below flip): they BUY rallies and SELL dips → price is ACCELERATED. Expect runs THROUGH the walls, stop-hunts and trend continuation until the flip is reclaimed.",
             "0DTE window: this gamma DECAYS to zero at expiry — strongest at the open, gone by the close (charm). Levels move fast; re-check every hour.",
-            "Flip (zero-gamma): 49,471 — 4.08% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 50,000 (+5.19%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
-            "Put wall 48,000 (+0.98%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
-            "→ Nearest dealer intervention zone: PUT WALL at 48,000 (+0.98%)."
+            "Flip (zero-gamma): 49,484 — 5.00% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 50,000 (+6.09%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
+            "Put wall 48,000 (+1.85%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
+            "→ Nearest dealer intervention zone: PUT WALL at 48,000 (+1.85%)."
           ],
           "_top": [
             [
               48000.0,
-              111395.26884971057,
-              -1226143.6378385995,
-              -1114748.368988889,
-              168.1
-            ],
-            [
-              48500.0,
-              132815.22011452,
-              -1076202.2986103592,
-              -943387.0784958391,
-              212.10000000000002
+              85776.27035925284,
+              -958293.955578408,
+              -872517.6852191552,
+              170.4
             ],
             [
               47000.0,
               0.0,
-              -616699.8489775775,
-              -616699.8489775775,
-              91.2
+              -668404.6198857825,
+              -668404.6198857825,
+              87.8
             ],
             [
               47500.0,
               0.0,
-              -574348.9372068709,
-              -574348.9372068709,
-              70.2
+              -582765.8377571519,
+              -582765.8377571519,
+              73.9
             ],
             [
-              49000.0,
-              116934.35474143531,
-              -443681.7877967373,
-              -326747.43305530195,
-              174.0
+              48500.0,
+              81713.39528160203,
+              -661496.7879969794,
+              -579783.3927153774,
+              212.10000000000002
             ],
             [
               46500.0,
               0.0,
-              -206003.5101097782,
-              -206003.5101097782,
+              -257681.1802757129,
+              -257681.1802757129,
               41.5
             ],
             [
-              50000.0,
-              161740.31581506415,
-              -30607.10837472568,
-              131133.20744033848,
-              205.5
+              49000.0,
+              61324.54935739831,
+              -229662.16439195105,
+              -168337.61503455276,
+              174.10000000000002
             ],
             [
               46000.0,
-              1038.518918295825,
-              -114583.25398530602,
-              -113544.73506701019,
+              1366.9651720590332,
+              -150808.0837194103,
+              -149441.11854735127,
               33.4
             ],
             [
+              50000.0,
+              93693.52129127164,
+              -17979.86797831281,
+              75713.65331295884,
+              205.5
+            ],
+            [
               50500.0,
-              103216.45747833895,
-              -7634.863236749595,
-              95581.59424158937,
+              41838.51731943016,
+              -3144.9339859378397,
+              38693.58333349232,
               191.6
             ],
             [
-              51000.0,
-              63588.665075304474,
-              -34347.190295382534,
-              29241.47477992194,
-              231.0
+              45000.0,
+              0.0,
+              -30482.940189511046,
+              -30482.940189511046,
+              14.3
             ]
           ]
         },
@@ -1015,30 +1025,40 @@
           "view": "week",
           "source": "Deribit option chain (live OI + IV)",
           "unit": "USD",
-          "spot_str": "47,533",
+          "spot_str": "47,129",
           "regime": "NEGATIVE",
           "regime_label": "NEGATIVE · accelerate",
-          "flip_str": "48,938",
-          "flip_pct_str": "+2.96%",
+          "flip_str": "48,936",
+          "flip_pct_str": "+3.83%",
           "cw_str": "50,000",
-          "cw_pct_str": "+5.19%",
+          "cw_pct_str": "+6.09%",
           "pw_str": "46,000",
-          "pw_pct_str": "-3.22%",
-          "gex_str": "-$7.3M",
+          "pw_pct_str": "-2.40%",
+          "gex_str": "-$7.8M",
           "pc_str": "1.13",
-          "oi_str": "16,716",
+          "oi_str": "16,730",
           "readout": [
             "Dealers are SHORT gamma (price below flip): they BUY rallies and SELL dips → price is ACCELERATED. Expect runs THROUGH the walls, stop-hunts and trend continuation until the flip is reclaimed.",
             "Window: expiries ≤ 7 days — the fast gamma that dominates this week's price action.",
-            "Flip (zero-gamma): 48,938 — 2.96% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 50,000 (+5.19%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
-            "Put wall 46,000 (-3.22%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
-            "→ Nearest dealer intervention zone: PUT WALL at 46,000 (-3.22%)."
+            "Flip (zero-gamma): 48,936 — 3.83% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 50,000 (+6.09%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
+            "Put wall 46,000 (-2.40%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
+            "→ Nearest dealer intervention zone: PUT WALL at 46,000 (-2.40%)."
           ],
-          "spot_native": 47532.58,
-          "flip_native": 48937.667791782136,
+          "spot_native": 47129.4,
+          "flip_native": 48935.91076327402,
           "bin_step": 250.0,
           "bins": [
+            {
+              "label": "41,375",
+              "gex": 0.0,
+              "cum": 0.0
+            },
+            {
+              "label": "41,625",
+              "gex": 0.0,
+              "cum": 0.0
+            },
             {
               "label": "41,875",
               "gex": 0.0,
@@ -1046,241 +1066,236 @@
             },
             {
               "label": "42,125",
-              "gex": -674572.7370675729,
-              "cum": -674572.7370675729
+              "gex": -745338.1221191576,
+              "cum": -745338.1221191576
             },
             {
               "label": "42,375",
               "gex": 0.0,
-              "cum": -674572.7370675729
+              "cum": -745338.1221191576
             },
             {
               "label": "42,625",
               "gex": 0.0,
-              "cum": -674572.7370675729
+              "cum": -745338.1221191576
             },
             {
               "label": "42,875",
               "gex": 0.0,
-              "cum": -674572.7370675729
+              "cum": -745338.1221191576
             },
             {
               "label": "43,125",
-              "gex": -260839.05222753226,
-              "cum": -935411.7892951051
+              "gex": -296563.84023583564,
+              "cum": -1041901.9623549932
             },
             {
               "label": "43,375",
               "gex": 0.0,
-              "cum": -935411.7892951051
+              "cum": -1041901.9623549932
             },
             {
               "label": "43,625",
               "gex": 0.0,
-              "cum": -935411.7892951051
+              "cum": -1041901.9623549932
             },
             {
               "label": "43,875",
               "gex": 0.0,
-              "cum": -935411.7892951051
+              "cum": -1041901.9623549932
             },
             {
               "label": "44,125",
-              "gex": -1323541.5384310966,
-              "cum": -2258953.3277262016
+              "gex": -1426990.9866295862,
+              "cum": -2468892.948984579
             },
             {
               "label": "44,375",
               "gex": 0.0,
-              "cum": -2258953.3277262016
+              "cum": -2468892.948984579
             },
             {
               "label": "44,625",
               "gex": 0.0,
-              "cum": -2258953.3277262016
+              "cum": -2468892.948984579
             },
             {
               "label": "44,875",
               "gex": 0.0,
-              "cum": -2258953.3277262016
+              "cum": -2468892.948984579
             },
             {
               "label": "45,125",
-              "gex": -766659.0965658191,
-              "cum": -3025612.4242920205
+              "gex": -825251.7542205665,
+              "cum": -3294144.703205146
             },
             {
               "label": "45,375",
               "gex": 0.0,
-              "cum": -3025612.4242920205
+              "cum": -3294144.703205146
             },
             {
               "label": "45,625",
               "gex": 0.0,
-              "cum": -3025612.4242920205
+              "cum": -3294144.703205146
             },
             {
               "label": "45,875",
               "gex": 0.0,
-              "cum": -3025612.4242920205
+              "cum": -3294144.703205146
             },
             {
               "label": "46,125",
-              "gex": -3734209.2154707345,
-              "cum": -6759821.6397627555
+              "gex": -3852176.5632316503,
+              "cum": -7146321.266436797
             },
             {
               "label": "46,375",
               "gex": 0.0,
-              "cum": -6759821.6397627555
+              "cum": -7146321.266436797
             },
             {
               "label": "46,625",
-              "gex": -206003.5101097782,
-              "cum": -6965825.149872534
+              "gex": -257681.1802757129,
+              "cum": -7404002.44671251
             },
             {
               "label": "46,875",
               "gex": 0.0,
-              "cum": -6965825.149872534
+              "cum": -7404002.44671251
             },
             {
               "label": "47,125",
-              "gex": -1696702.8882036489,
-              "cum": -8662528.038076183
+              "gex": -1758739.1479129426,
+              "cum": -9162741.594625453
             },
             {
               "label": "47,375",
               "gex": 0.0,
-              "cum": -8662528.038076183
+              "cum": -9162741.594625453
             },
             {
               "label": "47,625",
-              "gex": -838719.3628001104,
-              "cum": -9501247.400876293
+              "gex": -838047.098131217,
+              "cum": -10000788.69275667
             },
             {
               "label": "47,875",
               "gex": 0.0,
-              "cum": -9501247.400876293
+              "cum": -10000788.69275667
             },
             {
               "label": "48,125",
-              "gex": -2094951.1400428382,
-              "cum": -11596198.54091913
+              "gex": -1792223.7825304049,
+              "cum": -11793012.475287074
             },
             {
               "label": "48,375",
               "gex": 0.0,
-              "cum": -11596198.54091913
+              "cum": -11793012.475287074
             },
             {
               "label": "48,625",
-              "gex": -1201672.1558205474,
-              "cum": -12797870.696739677
+              "gex": -797789.8402676877,
+              "cum": -12590802.315554762
             },
             {
               "label": "48,875",
               "gex": 0.0,
-              "cum": -12797870.696739677
+              "cum": -12590802.315554762
             },
             {
               "label": "49,125",
-              "gex": -1169450.861326072,
-              "cum": -13967321.55806575
+              "gex": -841578.4989115078,
+              "cum": -13432380.81446627
             },
             {
               "label": "49,375",
               "gex": 0.0,
-              "cum": -13967321.55806575
+              "cum": -13432380.81446627
             },
             {
               "label": "49,625",
-              "gex": 123434.57629729336,
-              "cum": -13843886.981768457
+              "gex": 94785.95076044448,
+              "cum": -13337594.863705825
             },
             {
               "label": "49,875",
               "gex": 0.0,
-              "cum": -13843886.981768457
+              "cum": -13337594.863705825
             },
             {
               "label": "50,125",
-              "gex": 2297075.6602629786,
-              "cum": -11546811.32150548
+              "gex": 1991901.5812551521,
+              "cum": -11345693.282450672
             },
             {
               "label": "50,375",
               "gex": 0.0,
-              "cum": -11546811.32150548
+              "cum": -11345693.282450672
             },
             {
               "label": "50,625",
-              "gex": 164765.5681747971,
-              "cum": -11382045.753330681
+              "gex": 96662.87067779322,
+              "cum": -11249030.411772879
             },
             {
               "label": "50,875",
               "gex": 0.0,
-              "cum": -11382045.753330681
+              "cum": -11249030.411772879
             },
             {
               "label": "51,125",
-              "gex": 764285.875053725,
-              "cum": -10617759.878276957
+              "gex": 626608.8492029512,
+              "cum": -10622421.562569927
             },
             {
               "label": "51,375",
               "gex": 0.0,
-              "cum": -10617759.878276957
+              "cum": -10622421.562569927
             },
             {
               "label": "51,625",
-              "gex": 138908.67584629697,
-              "cum": -10478851.20243066
+              "gex": 103229.05844749264,
+              "cum": -10519192.504122434
             },
             {
               "label": "51,875",
               "gex": 0.0,
-              "cum": -10478851.20243066
+              "cum": -10519192.504122434
             },
             {
               "label": "52,125",
-              "gex": 1452391.6871261166,
-              "cum": -9026459.515304543
+              "gex": 1258235.1498606126,
+              "cum": -9260957.354261821
             },
             {
               "label": "52,375",
               "gex": 0.0,
-              "cum": -9026459.515304543
+              "cum": -9260957.354261821
             },
             {
               "label": "52,625",
-              "gex": 14837.927647385015,
-              "cum": -9011621.587657157
+              "gex": 11330.686621921635,
+              "cum": -9249626.6676399
             },
             {
               "label": "52,875",
               "gex": 0.0,
-              "cum": -9011621.587657157
-            },
-            {
-              "label": "53,125",
-              "gex": 776158.2159384587,
-              "cum": -8235463.371718699
+              "cum": -9249626.6676399
             }
           ],
           "vlines": [
             {
-              "v": 47532.58,
+              "v": 47129.4,
               "color": "#ffffff",
-              "label": "SPOT 47,533",
+              "label": "SPOT 47,129",
               "dash": []
             },
             {
-              "v": 48937.667791782136,
+              "v": 48935.91076327402,
               "color": "#ff9800",
-              "label": "FLIP 48,938",
+              "label": "FLIP 48,936",
               "dash": [
                 6,
                 4
@@ -1308,192 +1323,192 @@
           "top_strikes": [
             {
               "k_str": "46,000",
-              "c_str": "$38.1K",
-              "p_str": "-$3.8M",
-              "net_str": "-$3.7M",
+              "c_str": "$39.1K",
+              "p_str": "-$3.9M",
+              "net_str": "-$3.9M",
               "oi_str": "1,794"
             },
             {
               "k_str": "50,000",
-              "c_str": "$2.8M",
-              "p_str": "-$522.0K",
-              "net_str": "$2.3M",
+              "c_str": "$2.5M",
+              "p_str": "-$458.2K",
+              "net_str": "$2.0M",
               "oi_str": "1,742"
             },
             {
               "k_str": "48,000",
-              "c_str": "$722.3K",
-              "p_str": "-$2.8M",
-              "net_str": "-$2.1M",
-              "oi_str": "973"
+              "c_str": "$676.5K",
+              "p_str": "-$2.5M",
+              "net_str": "-$1.8M",
+              "oi_str": "975"
             },
             {
               "k_str": "47,000",
-              "c_str": "$270.7K",
+              "c_str": "$269.2K",
               "p_str": "-$2.0M",
-              "net_str": "-$1.7M",
-              "oi_str": "672"
-            },
-            {
-              "k_str": "52,000",
-              "c_str": "$1.5M",
-              "p_str": "-$12.6K",
-              "net_str": "$1.5M",
-              "oi_str": "1,261"
+              "net_str": "-$1.8M",
+              "oi_str": "669"
             },
             {
               "k_str": "44,000",
-              "c_str": "$13.7K",
-              "p_str": "-$1.3M",
-              "net_str": "-$1.3M",
+              "c_str": "$14.7K",
+              "p_str": "-$1.4M",
+              "net_str": "-$1.4M",
               "oi_str": "973"
             },
             {
-              "k_str": "48,500",
-              "c_str": "$135.8K",
-              "p_str": "-$1.3M",
-              "net_str": "-$1.2M",
-              "oi_str": "272"
+              "k_str": "52,000",
+              "c_str": "$1.3M",
+              "p_str": "-$10.9K",
+              "net_str": "$1.3M",
+              "oi_str": "1,261"
             },
             {
               "k_str": "49,000",
-              "c_str": "$907.6K",
-              "p_str": "-$2.1M",
-              "net_str": "-$1.2M",
-              "oi_str": "1,090"
+              "c_str": "$817.2K",
+              "p_str": "-$1.7M",
+              "net_str": "-$841.6K",
+              "oi_str": "1,097"
             },
             {
               "k_str": "47,500",
               "c_str": "$0",
-              "p_str": "-$838.7K",
-              "net_str": "-$838.7K",
-              "oi_str": "127"
+              "p_str": "-$838.0K",
+              "net_str": "-$838.0K",
+              "oi_str": "131"
             },
             {
-              "k_str": "53,000",
-              "c_str": "$785.4K",
-              "p_str": "-$9.3K",
-              "net_str": "$776.2K",
-              "oi_str": "1,054"
+              "k_str": "45,000",
+              "c_str": "$215.8K",
+              "p_str": "-$1.0M",
+              "net_str": "-$825.3K",
+              "oi_str": "665"
+            },
+            {
+              "k_str": "48,500",
+              "c_str": "$84.3K",
+              "p_str": "-$882.1K",
+              "net_str": "-$797.8K",
+              "oi_str": "272"
             }
           ],
           "expiries": [
             {
               "exp": "2027-01-02",
-              "gex_str": "-$3.7M",
-              "oi_str": "2,077",
-              "share_str": "51%"
+              "gex_str": "-$3.2M",
+              "oi_str": "2,079",
+              "share_str": "41%"
             },
             {
               "exp": "2027-01-03",
-              "gex_str": "-$1.0M",
-              "oi_str": "1,453",
+              "gex_str": "-$1.1M",
+              "oi_str": "1,456",
               "share_str": "14%"
             },
             {
               "exp": "2027-01-04",
-              "gex_str": "-$453.2K",
+              "gex_str": "-$518.3K",
               "oi_str": "739",
-              "share_str": "6%"
+              "share_str": "7%"
             },
             {
               "exp": "2027-01-05",
-              "gex_str": "-$41.4K",
-              "oi_str": "107",
+              "gex_str": "-$53.5K",
+              "oi_str": "114",
               "share_str": "1%"
             },
             {
               "exp": "2027-01-08",
-              "gex_str": "-$2.1M",
-              "oi_str": "12,341",
-              "share_str": "29%"
+              "gex_str": "-$3.0M",
+              "oi_str": "12,342",
+              "share_str": "38%"
             }
           ],
-          "_spot": 47532.58,
-          "_flip": 48937.667791782136,
+          "_spot": 47129.4,
+          "_flip": 48935.91076327402,
           "_cw": 50000.0,
           "_pw": 46000.0,
-          "_net_gex": -7264035.851878902,
-          "_pc": 1.1318820063511497,
-          "_oi": 16716.300000000003,
+          "_net_gex": -7836646.403900813,
+          "_pc": 1.1318348051021319,
+          "_oi": 16730.0,
           "_readout": [
             "Dealers are SHORT gamma (price below flip): they BUY rallies and SELL dips → price is ACCELERATED. Expect runs THROUGH the walls, stop-hunts and trend continuation until the flip is reclaimed.",
             "Window: expiries ≤ 7 days — the fast gamma that dominates this week's price action.",
-            "Flip (zero-gamma): 48,938 — 2.96% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 50,000 (+5.19%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
-            "Put wall 46,000 (-3.22%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
-            "→ Nearest dealer intervention zone: PUT WALL at 46,000 (-3.22%)."
+            "Flip (zero-gamma): 48,936 — 3.83% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 50,000 (+6.09%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
+            "Put wall 46,000 (-2.40%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
+            "→ Nearest dealer intervention zone: PUT WALL at 46,000 (-2.40%)."
           ],
           "_top": [
             [
               46000.0,
-              38070.09850368431,
-              -3772279.3139744187,
-              -3734209.2154707345,
+              39140.60897765594,
+              -3891317.172209306,
+              -3852176.5632316503,
               1793.7999999999997
             ],
             [
               50000.0,
-              2819054.0975586446,
-              -521978.437295666,
-              2297075.6602629786,
+              2450098.1445701215,
+              -458196.5633149692,
+              1991901.5812551521,
               1742.4
             ],
             [
               48000.0,
-              722270.4498109065,
-              -2817221.589853745,
-              -2094951.1400428382,
-              972.8
+              676459.5462087085,
+              -2468683.328739113,
+              -1792223.7825304049,
+              975.3
             ],
             [
               47000.0,
-              270708.86090249615,
-              -1967411.749106145,
-              -1696702.8882036489,
-              671.9000000000001
-            ],
-            [
-              52000.0,
-              1464957.3629251774,
-              -12565.675799060868,
-              1452391.6871261166,
-              1261.2
+              269170.2570554771,
+              -2027909.4049684196,
+              -1758739.1479129426,
+              668.8
             ],
             [
               44000.0,
-              13681.121521817455,
-              -1337222.659952914,
-              -1323541.5384310966,
-              973.3000000000001
+              14680.051771240356,
+              -1441671.0384008265,
+              -1426990.9866295862,
+              973.4000000000001
             ],
             [
-              48500.0,
-              135846.26155163403,
-              -1337518.4173721815,
-              -1201672.1558205474,
-              272.2
+              52000.0,
+              1269094.2957927946,
+              -10859.14593218203,
+              1258235.1498606126,
+              1261.3000000000002
             ],
             [
               49000.0,
-              907617.3795051174,
-              -2077068.2408311893,
-              -1169450.861326072,
-              1090.1999999999998
+              817195.2284972214,
+              -1658773.727408729,
+              -841578.4989115078,
+              1096.6
             ],
             [
               47500.0,
               0.0,
-              -838719.3628001104,
-              -838719.3628001104,
-              127.4
+              -838047.098131217,
+              -838047.098131217,
+              131.1
             ],
             [
-              53000.0,
-              785411.1779453433,
-              -9252.962006884552,
-              776158.2159384587,
-              1053.9
+              45000.0,
+              215766.91881089186,
+              -1041018.6730314583,
+              -825251.7542205665,
+              664.9999999999999
+            ],
+            [
+              48500.0,
+              84293.9939346821,
+              -882083.8342023699,
+              -797789.8402676877,
+              272.3
             ]
           ]
         }
@@ -4642,29 +4657,39 @@
           "view": "total",
           "source": "Deribit option chain (live OI + IV)",
           "unit": "USD",
-          "spot_str": "1,562.3",
-          "regime": "POSITIVE",
-          "regime_label": "POSITIVE · reverse",
-          "flip_str": "1,556.4",
-          "flip_pct_str": "-0.38%",
+          "spot_str": "1,545.4",
+          "regime": "NEGATIVE",
+          "regime_label": "NEGATIVE · accelerate",
+          "flip_str": "1,556.0",
+          "flip_pct_str": "+0.68%",
           "cw_str": "1,600.0",
-          "cw_pct_str": "+2.41%",
+          "cw_pct_str": "+3.53%",
           "pw_str": "1,400.0",
-          "pw_pct_str": "-10.39%",
-          "gex_str": "$285.9K",
+          "pw_pct_str": "-9.41%",
+          "gex_str": "-$488.8K",
           "pc_str": "1.24",
-          "oi_str": "1,179,251",
+          "oi_str": "1,179,291",
           "readout": [
-            "Dealers are LONG gamma (price above flip): they SELL rallies and BUY dips → price is DAMPENED. Expect REVERSALS at the walls and pinning — breakouts above the call wall tend to fail.",
-            "Flip (zero-gamma): 1,556.4 — 0.38% below spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 1,600.0 (+2.41%): biggest dealer call gamma — dealers SELL into strength here → reversal / pin zone.",
-            "Put wall 1,400.0 (-10.39%): biggest dealer put gamma — dealers BUY into weakness here → bounce / pin zone.",
-            "→ Nearest dealer intervention zone: CALL WALL at 1,600.0 (+2.41%)."
+            "Dealers are SHORT gamma (price below flip): they BUY rallies and SELL dips → price is ACCELERATED. Expect runs THROUGH the walls, stop-hunts and trend continuation until the flip is reclaimed.",
+            "Flip (zero-gamma): 1,556.0 — 0.68% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 1,600.0 (+3.53%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
+            "Put wall 1,400.0 (-9.41%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
+            "→ Nearest dealer intervention zone: CALL WALL at 1,600.0 (+3.53%)."
           ],
-          "spot_native": 1562.29,
-          "flip_native": 1556.412568832965,
+          "spot_native": 1545.44,
+          "flip_native": 1555.9968517472403,
           "bin_step": 10.0,
           "bins": [
+            {
+              "label": "1,355",
+              "gex": 0.0,
+              "cum": 0.0
+            },
+            {
+              "label": "1,365",
+              "gex": 0.0,
+              "cum": 0.0
+            },
             {
               "label": "1,375",
               "gex": 0.0,
@@ -4682,191 +4707,186 @@
             },
             {
               "label": "1,405",
-              "gex": -1398071.1973430777,
-              "cum": -1398071.1973430777
+              "gex": -1469120.3872788637,
+              "cum": -1469120.3872788637
             },
             {
               "label": "1,415",
               "gex": 0.0,
-              "cum": -1398071.1973430777
+              "cum": -1469120.3872788637
             },
             {
               "label": "1,425",
-              "gex": -6286.900000229146,
-              "cum": -1404358.097343307
+              "gex": -8115.412555942079,
+              "cum": -1477235.7998348058
             },
             {
               "label": "1,435",
               "gex": 0.0,
-              "cum": -1404358.097343307
+              "cum": -1477235.7998348058
             },
             {
               "label": "1,445",
-              "gex": -9765.639149872704,
-              "cum": -1414123.7364931798
+              "gex": -12768.243217813517,
+              "cum": -1490004.0430526193
             },
             {
               "label": "1,455",
-              "gex": -423691.7827986582,
-              "cum": -1837815.519291838
+              "gex": -443953.96673234785,
+              "cum": -1933958.0097849672
             },
             {
               "label": "1,465",
-              "gex": -489.2750117124015,
-              "cum": -1838304.7943035504
+              "gex": -708.6576588791596,
+              "cum": -1934666.6674438464
             },
             {
               "label": "1,475",
               "gex": 0.0,
-              "cum": -1838304.7943035504
+              "cum": -1934666.6674438464
             },
             {
               "label": "1,485",
-              "gex": -3189.0881726729203,
-              "cum": -1841493.8824762234
+              "gex": -4155.794106854328,
+              "cum": -1938822.4615507007
             },
             {
               "label": "1,495",
               "gex": 0.0,
-              "cum": -1841493.8824762234
+              "cum": -1938822.4615507007
             },
             {
               "label": "1,505",
-              "gex": -300109.0669632404,
-              "cum": -2141602.9494394637
+              "gex": -328173.54392941843,
+              "cum": -2266996.005480119
             },
             {
               "label": "1,515",
               "gex": 0.0,
-              "cum": -2141602.9494394637
+              "cum": -2266996.005480119
             },
             {
               "label": "1,525",
-              "gex": -99172.34328152014,
-              "cum": -2240775.2927209837
+              "gex": -121977.33084047642,
+              "cum": -2388973.3363205954
             },
             {
               "label": "1,535",
               "gex": 0.0,
-              "cum": -2240775.2927209837
+              "cum": -2388973.3363205954
             },
             {
               "label": "1,545",
-              "gex": -91108.14009689493,
-              "cum": -2331883.4328178787
+              "gex": -105128.5221117054,
+              "cum": -2494101.858432301
             },
             {
               "label": "1,555",
-              "gex": -103962.62169323697,
-              "cum": -2435846.0545111154
+              "gex": -103987.03574382202,
+              "cum": -2598088.8941761227
             },
             {
               "label": "1,565",
-              "gex": -209792.47391523654,
-              "cum": -2645638.528426352
+              "gex": -204673.62479497728,
+              "cum": -2802762.5189711
             },
             {
               "label": "1,575",
               "gex": 0.0,
-              "cum": -2645638.528426352
+              "cum": -2802762.5189711
             },
             {
               "label": "1,585",
-              "gex": 31890.987122058235,
-              "cum": -2613747.5413042936
+              "gex": 19928.269206036523,
+              "cum": -2782834.2497650636
             },
             {
               "label": "1,595",
               "gex": 0.0,
-              "cum": -2613747.5413042936
+              "cum": -2782834.2497650636
             },
             {
               "label": "1,605",
-              "gex": 312602.56119750853,
-              "cum": -2301144.980106785
+              "gex": 291080.910549675,
+              "cum": -2491753.3392153885
             },
             {
               "label": "1,615",
               "gex": 0.0,
-              "cum": -2301144.980106785
+              "cum": -2491753.3392153885
             },
             {
               "label": "1,625",
-              "gex": 61603.980837448165,
-              "cum": -2239540.999269337
+              "gex": 32151.589121038865,
+              "cum": -2459601.7500943495
             },
             {
               "label": "1,635",
               "gex": 0.0,
-              "cum": -2239540.999269337
+              "cum": -2459601.7500943495
             },
             {
               "label": "1,645",
-              "gex": 512212.2598857837,
-              "cum": -1727328.7393835532
+              "gex": 400407.47424317704,
+              "cum": -2059194.2758511724
             },
             {
               "label": "1,655",
-              "gex": 312247.1491386624,
-              "cum": -1415081.5902448907
+              "gex": 288510.16504962416,
+              "cum": -1770684.1108015482
             },
             {
               "label": "1,665",
-              "gex": 186149.40212092432,
-              "cum": -1228932.1881239663
+              "gex": 118835.7568289717,
+              "cum": -1651848.3539725766
             },
             {
               "label": "1,675",
               "gex": 0.0,
-              "cum": -1228932.1881239663
+              "cum": -1651848.3539725766
             },
             {
               "label": "1,685",
-              "gex": 62144.16544726276,
-              "cum": -1166788.0226767035
+              "gex": 38440.93766510745,
+              "cum": -1613407.4163074691
             },
             {
               "label": "1,695",
               "gex": 0.0,
-              "cum": -1166788.0226767035
+              "cum": -1613407.4163074691
             },
             {
               "label": "1,705",
-              "gex": 443369.88587956555,
-              "cum": -723418.136797138
+              "gex": 399085.2635171925,
+              "cum": -1214322.1527902766
             },
             {
               "label": "1,715",
               "gex": 0.0,
-              "cum": -723418.136797138
+              "cum": -1214322.1527902766
             },
             {
               "label": "1,725",
-              "gex": 6862.443825626717,
-              "cum": -716555.6929715113
+              "gex": 4962.14099974206,
+              "cum": -1209360.0117905345
             },
             {
               "label": "1,735",
               "gex": 0.0,
-              "cum": -716555.6929715113
-            },
-            {
-              "label": "1,745",
-              "gex": 53.16840477029413,
-              "cum": -716502.524566741
+              "cum": -1209360.0117905345
             }
           ],
           "vlines": [
             {
-              "v": 1562.29,
+              "v": 1545.44,
               "color": "#ffffff",
-              "label": "SPOT 1,562.3",
+              "label": "SPOT 1,545.4",
               "dash": []
             },
             {
-              "v": 1556.412568832965,
+              "v": 1555.9968517472403,
               "color": "#ff9800",
-              "label": "FLIP 1,556.4",
+              "label": "FLIP 1,556.0",
               "dash": [
                 6,
                 4
@@ -4894,239 +4914,239 @@
           "top_strikes": [
             {
               "k_str": "1,400.0",
-              "c_str": "$132.1K",
-              "p_str": "-$1.5M",
-              "net_str": "-$1.4M",
+              "c_str": "$135.2K",
+              "p_str": "-$1.6M",
+              "net_str": "-$1.5M",
               "oi_str": "70,358"
             },
             {
               "k_str": "1,750.0",
-              "c_str": "$637.1K",
-              "p_str": "-$123.9K",
-              "net_str": "$513.2K",
-              "oi_str": "25,416"
-            },
-            {
-              "k_str": "1,640.0",
-              "c_str": "$529.7K",
-              "p_str": "-$17.5K",
-              "net_str": "$512.2K",
-              "oi_str": "7,100"
-            },
-            {
-              "k_str": "1,700.0",
-              "c_str": "$853.4K",
-              "p_str": "-$410.1K",
-              "net_str": "$443.4K",
-              "oi_str": "47,268"
+              "c_str": "$602.9K",
+              "p_str": "-$118.1K",
+              "net_str": "$484.8K",
+              "oi_str": "25,420"
             },
             {
               "k_str": "1,450.0",
-              "c_str": "$144.1K",
-              "p_str": "-$567.8K",
-              "net_str": "-$423.7K",
-              "oi_str": "22,058"
+              "c_str": "$148.1K",
+              "p_str": "-$592.0K",
+              "net_str": "-$444.0K",
+              "oi_str": "22,055"
+            },
+            {
+              "k_str": "1,640.0",
+              "c_str": "$412.0K",
+              "p_str": "-$11.6K",
+              "net_str": "$400.4K",
+              "oi_str": "7,105"
+            },
+            {
+              "k_str": "1,700.0",
+              "c_str": "$797.4K",
+              "p_str": "-$398.3K",
+              "net_str": "$399.1K",
+              "oi_str": "47,268"
+            },
+            {
+              "k_str": "1,500.0",
+              "c_str": "$620.8K",
+              "p_str": "-$949.0K",
+              "net_str": "-$328.2K",
+              "oi_str": "54,971"
             },
             {
               "k_str": "1,600.0",
-              "c_str": "$896.6K",
-              "p_str": "-$584.0K",
-              "net_str": "$312.6K",
+              "c_str": "$828.7K",
+              "p_str": "-$537.6K",
+              "net_str": "$291.1K",
               "oi_str": "40,994"
             },
             {
               "k_str": "1,650.0",
-              "c_str": "$597.4K",
-              "p_str": "-$285.1K",
-              "net_str": "$312.2K",
-              "oi_str": "21,523"
-            },
-            {
-              "k_str": "1,500.0",
-              "c_str": "$614.2K",
-              "p_str": "-$914.3K",
-              "net_str": "-$300.1K",
-              "oi_str": "54,956"
+              "c_str": "$561.8K",
+              "p_str": "-$273.3K",
+              "net_str": "$288.5K",
+              "oi_str": "21,525"
             },
             {
               "k_str": "1,560.0",
-              "c_str": "$87.2K",
-              "p_str": "-$297.0K",
-              "net_str": "-$209.8K",
-              "oi_str": "2,289"
+              "c_str": "$83.0K",
+              "p_str": "-$287.6K",
+              "net_str": "-$204.7K",
+              "oi_str": "2,291"
             },
             {
-              "k_str": "1,660.0",
-              "c_str": "$187.6K",
-              "p_str": "-$1.5K",
-              "net_str": "$186.1K",
-              "oi_str": "4,489"
+              "k_str": "1,350.0",
+              "c_str": "$29.9K",
+              "p_str": "-$168.9K",
+              "net_str": "-$139.0K",
+              "oi_str": "8,734"
             }
           ],
           "expiries": [
             {
               "exp": "2027-01-02",
-              "gex_str": "$7.1K",
-              "oi_str": "14,026",
-              "share_str": "0%"
+              "gex_str": "-$146.4K",
+              "oi_str": "14,036",
+              "share_str": "6%"
             },
             {
               "exp": "2027-01-03",
-              "gex_str": "$70.3K",
-              "oi_str": "7,362",
-              "share_str": "3%"
+              "gex_str": "$2.3K",
+              "oi_str": "7,366",
+              "share_str": "0%"
             },
             {
               "exp": "2027-01-04",
-              "gex_str": "$327.1K",
+              "gex_str": "$201.5K",
               "oi_str": "12,231",
-              "share_str": "12%"
+              "share_str": "8%"
             },
             {
               "exp": "2027-01-05",
-              "gex_str": "$16.5K",
+              "gex_str": "$14.3K",
               "oi_str": "391",
               "share_str": "1%"
             },
             {
               "exp": "2027-01-08",
-              "gex_str": "$230.7K",
-              "oi_str": "59,134",
-              "share_str": "9%"
+              "gex_str": "$94.4K",
+              "oi_str": "59,146",
+              "share_str": "4%"
             },
             {
               "exp": "2027-01-15",
-              "gex_str": "-$46.8K",
-              "oi_str": "21,991",
-              "share_str": "2%"
+              "gex_str": "-$79.2K",
+              "oi_str": "22,005",
+              "share_str": "3%"
             },
             {
               "exp": "2027-01-22",
-              "gex_str": "-$48.2K",
+              "gex_str": "-$51.6K",
               "oi_str": "4,371",
               "share_str": "2%"
             },
             {
               "exp": "2027-01-29",
-              "gex_str": "-$1.1M",
-              "oi_str": "395,733",
-              "share_str": "41%"
+              "gex_str": "-$1.3M",
+              "oi_str": "395,735",
+              "share_str": "49%"
             },
             {
               "exp": "2027-02-26",
-              "gex_str": "$243.6K",
+              "gex_str": "$218.3K",
               "oi_str": "65,784",
-              "share_str": "9%"
+              "share_str": "8%"
             },
             {
               "exp": "2027-03-26",
-              "gex_str": "$405.1K",
-              "oi_str": "302,560",
-              "share_str": "15%"
+              "gex_str": "$367.9K",
+              "oi_str": "302,559",
+              "share_str": "14%"
             },
             {
               "exp": "2027-06-25",
-              "gex_str": "$140.4K",
+              "gex_str": "$125.0K",
               "oi_str": "168,570",
               "share_str": "5%"
             },
             {
               "exp": "2027-09-24",
-              "gex_str": "$28.3K",
-              "oi_str": "118,394",
+              "gex_str": "$22.6K",
+              "oi_str": "118,393",
               "share_str": "1%"
             },
             {
               "exp": "2027-12-31",
-              "gex_str": "$30.2K",
+              "gex_str": "$29.2K",
               "oi_str": "8,704",
               "share_str": "1%"
             }
           ],
-          "_spot": 1562.29,
-          "_flip": 1556.412568832965,
+          "_spot": 1545.44,
+          "_flip": 1555.9968517472403,
           "_cw": 1600.0,
           "_pw": 1400.0,
-          "_net_gex": 285920.00128774776,
-          "_pc": 1.2376212261224149,
-          "_oi": 1179251.0,
+          "_net_gex": -488831.3945168561,
+          "_pc": 1.2376376832218585,
+          "_oi": 1179291.0,
           "_readout": [
-            "Dealers are LONG gamma (price above flip): they SELL rallies and BUY dips → price is DAMPENED. Expect REVERSALS at the walls and pinning — breakouts above the call wall tend to fail.",
-            "Flip (zero-gamma): 1,556.4 — 0.38% below spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 1,600.0 (+2.41%): biggest dealer call gamma — dealers SELL into strength here → reversal / pin zone.",
-            "Put wall 1,400.0 (-10.39%): biggest dealer put gamma — dealers BUY into weakness here → bounce / pin zone.",
-            "→ Nearest dealer intervention zone: CALL WALL at 1,600.0 (+2.41%)."
+            "Dealers are SHORT gamma (price below flip): they BUY rallies and SELL dips → price is ACCELERATED. Expect runs THROUGH the walls, stop-hunts and trend continuation until the flip is reclaimed.",
+            "Flip (zero-gamma): 1,556.0 — 0.68% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 1,600.0 (+3.53%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
+            "Put wall 1,400.0 (-9.41%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
+            "→ Nearest dealer intervention zone: CALL WALL at 1,600.0 (+3.53%)."
           ],
           "_top": [
             [
               1400.0,
-              132080.11425129583,
-              -1530151.3115943735,
-              -1398071.1973430777,
+              135187.07462434573,
+              -1604307.4619032093,
+              -1469120.3872788637,
               70358.0
             ],
             [
               1750.0,
-              637132.0322149361,
-              -123938.54696481331,
-              513193.4852501227,
-              25416.0
-            ],
-            [
-              1640.0,
-              529663.258439144,
-              -17450.99855336028,
-              512212.2598857837,
-              7100.0
-            ],
-            [
-              1700.0,
-              853435.2700943075,
-              -410065.38421474217,
-              443369.88587956555,
-              47268.0
+              602935.4774767217,
+              -118114.21082924007,
+              484821.2666474817,
+              25420.0
             ],
             [
               1450.0,
-              144105.56861881123,
-              -567797.3514174694,
-              -423691.7827986582,
-              22058.0
+              148066.4069316981,
+              -592020.3736640459,
+              -443953.96673234785,
+              22055.0
+            ],
+            [
+              1640.0,
+              412015.71313990036,
+              -11608.23889672327,
+              400407.47424317704,
+              7105.0
+            ],
+            [
+              1700.0,
+              797433.5313827932,
+              -398348.26786560076,
+              399085.2635171925,
+              47268.0
+            ],
+            [
+              1500.0,
+              620808.850970643,
+              -948982.3949000615,
+              -328173.54392941843,
+              54971.0
             ],
             [
               1600.0,
-              896604.4158846316,
-              -584001.854687123,
-              312602.56119750853,
+              828674.3201538092,
+              -537593.4096041342,
+              291080.910549675,
               40994.0
             ],
             [
               1650.0,
-              597394.3701395477,
-              -285147.22100088536,
-              312247.1491386624,
-              21523.0
-            ],
-            [
-              1500.0,
-              614238.9593268938,
-              -914348.0262901342,
-              -300109.0669632404,
-              54956.0
+              561819.0894401972,
+              -273308.9243905731,
+              288510.16504962416,
+              21525.0
             ],
             [
               1560.0,
-              87185.5751786032,
-              -296978.04909383977,
-              -209792.47391523654,
-              2289.0
+              82957.44277995203,
+              -287631.06757492933,
+              -204673.62479497728,
+              2291.0
             ],
             [
-              1660.0,
-              187638.05689002178,
-              -1488.6547690974344,
-              186149.40212092432,
-              4489.0
+              1350.0,
+              29859.583729456957,
+              -168865.41060758074,
+              -139005.8268781238,
+              8734.0
             ]
           ]
         },
@@ -5136,30 +5156,40 @@
           "view": "d0",
           "source": "Deribit option chain (live OI + IV)",
           "unit": "USD",
-          "spot_str": "1,562.3",
-          "regime": "TRANSITION",
-          "regime_label": "AT FLIP · breakout",
-          "flip_str": "1,561.7",
-          "flip_pct_str": "-0.04%",
-          "cw_str": "1,620.0",
-          "cw_pct_str": "+3.69%",
+          "spot_str": "1,545.4",
+          "regime": "NEGATIVE",
+          "regime_label": "NEGATIVE · accelerate",
+          "flip_str": "1,560.6",
+          "flip_pct_str": "+0.98%",
+          "cw_str": "1,580.0",
+          "cw_pct_str": "+2.24%",
           "pw_str": "1,540.0",
-          "pw_pct_str": "-1.43%",
-          "gex_str": "$7.1K",
+          "pw_pct_str": "-0.35%",
+          "gex_str": "-$146.4K",
           "pc_str": "2.02",
-          "oi_str": "14,026",
+          "oi_str": "14,036",
           "readout": [
-            "Price is sitting ON the flip: dealer hedging flow ≈ 0 — this is the maximum-uncertainty point where breakouts initiate. First sustained move away from the flip picks the regime.",
+            "Dealers are SHORT gamma (price below flip): they BUY rallies and SELL dips → price is ACCELERATED. Expect runs THROUGH the walls, stop-hunts and trend continuation until the flip is reclaimed.",
             "0DTE window: this gamma DECAYS to zero at expiry — strongest at the open, gone by the close (charm). Levels move fast; re-check every hour.",
-            "Flip (zero-gamma): 1,561.7 — 0.04% below spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 1,620.0 (+3.69%): biggest dealer call gamma — dealers SELL into strength here → reversal / pin zone.",
-            "Put wall 1,540.0 (-1.43%): biggest dealer put gamma — dealers BUY into weakness here → bounce / pin zone.",
-            "→ Nearest dealer intervention zone: PUT WALL at 1,540.0 (-1.43%)."
+            "Flip (zero-gamma): 1,560.6 — 0.98% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 1,580.0 (+2.24%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
+            "Put wall 1,540.0 (-0.35%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
+            "→ Nearest dealer intervention zone: PUT WALL at 1,540.0 (-0.35%)."
           ],
-          "spot_native": 1562.29,
-          "flip_native": 1561.6703407542677,
+          "spot_native": 1545.44,
+          "flip_native": 1560.570939802028,
           "bin_step": 10.0,
           "bins": [
+            {
+              "label": "1,355",
+              "gex": 0.0,
+              "cum": 0.0
+            },
+            {
+              "label": "1,365",
+              "gex": 0.0,
+              "cum": 0.0
+            },
             {
               "label": "1,375",
               "gex": 0.0,
@@ -5177,200 +5207,195 @@
             },
             {
               "label": "1,405",
-              "gex": -6320.255502095417,
-              "cum": -6320.255502095417
+              "gex": -8172.6950170418595,
+              "cum": -8172.6950170418595
             },
             {
               "label": "1,415",
               "gex": 0.0,
-              "cum": -6320.255502095417
+              "cum": -8172.6950170418595
             },
             {
               "label": "1,425",
-              "gex": -6286.900000229146,
-              "cum": -12607.155502324564
+              "gex": -8115.412555942079,
+              "cum": -16288.10757298394
             },
             {
               "label": "1,435",
               "gex": 0.0,
-              "cum": -12607.155502324564
+              "cum": -16288.10757298394
             },
             {
               "label": "1,445",
-              "gex": -8444.169924904021,
-              "cum": -21051.325427228585
+              "gex": -11154.754964068094,
+              "cum": -27442.86253705203
             },
             {
               "label": "1,455",
-              "gex": -8748.334537020955,
-              "cum": -29799.659964249542
+              "gex": -11527.416916929651,
+              "cum": -38970.27945398168
             },
             {
               "label": "1,465",
-              "gex": -489.2750117124015,
-              "cum": -30288.934975961944
+              "gex": -708.6576588791596,
+              "cum": -39678.93711286084
             },
             {
               "label": "1,475",
               "gex": 0.0,
-              "cum": -30288.934975961944
+              "cum": -39678.93711286084
             },
             {
               "label": "1,485",
-              "gex": -2452.3726276949155,
-              "cum": -32741.30760365686
+              "gex": -3288.4268305992914,
+              "cum": -42967.36394346013
             },
             {
               "label": "1,495",
               "gex": 0.0,
-              "cum": -32741.30760365686
+              "cum": -42967.36394346013
             },
             {
               "label": "1,505",
-              "gex": -21225.52323146745,
-              "cum": -53966.83083512431
+              "gex": -28414.889831377444,
+              "cum": -71382.25377483758
             },
             {
               "label": "1,515",
               "gex": 0.0,
-              "cum": -53966.83083512431
+              "cum": -71382.25377483758
             },
             {
               "label": "1,525",
-              "gex": -68772.99812027728,
-              "cum": -122739.82895540158
+              "gex": -88397.21423657471,
+              "cum": -159779.4680114123
             },
             {
               "label": "1,535",
               "gex": 0.0,
-              "cum": -122739.82895540158
+              "cum": -159779.4680114123
             },
             {
               "label": "1,545",
-              "gex": -80774.00421973132,
-              "cum": -203513.8331751329
+              "gex": -94220.71716199773,
+              "cum": -254000.18517341005
             },
             {
               "label": "1,555",
-              "gex": -5445.25876357343,
-              "cum": -208959.09193870632
+              "gex": -5887.461769020812,
+              "cum": -259887.64694243087
             },
             {
               "label": "1,565",
-              "gex": -28719.05898884237,
-              "cum": -237678.1509275487
+              "gex": -27583.987323883004,
+              "cum": -287471.63426631386
             },
             {
               "label": "1,575",
               "gex": 0.0,
-              "cum": -237678.1509275487
+              "cum": -287471.63426631386
             },
             {
               "label": "1,585",
-              "gex": 52194.07337326316,
-              "cum": -185484.07755428553
+              "gex": 38094.19246426043,
+              "cum": -249377.44180205342
             },
             {
               "label": "1,595",
               "gex": 0.0,
-              "cum": -185484.07755428553
+              "cum": -249377.44180205342
             },
             {
               "label": "1,605",
-              "gex": -24215.79303850069,
-              "cum": -209699.87059278623
+              "gex": -14277.344936552552,
+              "cum": -263654.786738606
             },
             {
               "label": "1,615",
               "gex": 0.0,
-              "cum": -209699.87059278623
+              "cum": -263654.786738606
             },
             {
               "label": "1,625",
-              "gex": 64213.10314342946,
-              "cum": -145486.7674493568
+              "gex": 34324.88596805861,
+              "cum": -229329.9007705474
             },
             {
               "label": "1,635",
               "gex": 0.0,
-              "cum": -145486.7674493568
+              "cum": -229329.9007705474
             },
             {
               "label": "1,645",
-              "gex": 14089.757923958465,
-              "cum": -131397.00952539832
+              "gex": 8010.391754003383,
+              "cum": -221319.509016544
             },
             {
               "label": "1,655",
-              "gex": 6161.52277142234,
-              "cum": -125235.48675397597
+              "gex": 3217.597437933638,
+              "cum": -218101.91157861036
             },
             {
               "label": "1,665",
-              "gex": 75948.43604723693,
-              "cum": -49287.05070673904
+              "gex": 38198.72046769573,
+              "cum": -179903.19111091463
             },
             {
               "label": "1,675",
               "gex": 0.0,
-              "cum": -49287.05070673904
+              "cum": -179903.19111091463
             },
             {
               "label": "1,685",
-              "gex": 52521.15969440042,
-              "cum": 3234.108987661377
+              "gex": 31276.677625568344,
+              "cum": -148626.51348534628
             },
             {
               "label": "1,695",
               "gex": 0.0,
-              "cum": 3234.108987661377
+              "cum": -148626.51348534628
             },
             {
               "label": "1,705",
-              "gex": 3060.6063647416786,
-              "cum": 6294.7153524030555
+              "gex": 2034.5178702361088,
+              "cum": -146591.99561511018
             },
             {
               "label": "1,715",
               "gex": 0.0,
-              "cum": 6294.7153524030555
+              "cum": -146591.99561511018
             },
             {
               "label": "1,725",
-              "gex": 555.2848119604992,
-              "cum": 6850.000164363555
+              "gex": 373.14325304920465,
+              "cum": -146218.85236206098
             },
             {
               "label": "1,735",
               "gex": 0.0,
-              "cum": 6850.000164363555
-            },
-            {
-              "label": "1,745",
-              "gex": 20.85625734871152,
-              "cum": 6870.856421712267
+              "cum": -146218.85236206098
             }
           ],
           "vlines": [
             {
-              "v": 1562.29,
+              "v": 1545.44,
               "color": "#ffffff",
-              "label": "SPOT 1,562.3",
+              "label": "SPOT 1,545.4",
               "dash": []
             },
             {
-              "v": 1561.6703407542677,
+              "v": 1560.570939802028,
               "color": "#ff9800",
-              "label": "FLIP 1,561.7",
+              "label": "FLIP 1,560.6",
               "dash": [
                 6,
                 4
               ]
             },
             {
-              "v": 1620.0,
+              "v": 1580.0,
               "color": "#ff5252",
-              "label": "CALL WALL 1,620.0",
+              "label": "CALL WALL 1,580.0",
               "dash": [
                 3,
                 3
@@ -5389,168 +5414,168 @@
           "top_strikes": [
             {
               "k_str": "1,540.0",
-              "c_str": "$48.9K",
-              "p_str": "-$129.7K",
-              "net_str": "-$80.8K",
+              "c_str": "$57.2K",
+              "p_str": "-$151.5K",
+              "net_str": "-$94.2K",
               "oi_str": "948"
-            },
-            {
-              "k_str": "1,660.0",
-              "c_str": "$76.0K",
-              "p_str": "-$90",
-              "net_str": "$75.9K",
-              "oi_str": "2,549"
             },
             {
               "k_str": "1,520.0",
               "c_str": "$0",
-              "p_str": "-$68.8K",
-              "net_str": "-$68.8K",
+              "p_str": "-$88.4K",
+              "net_str": "-$88.4K",
               "oi_str": "523"
             },
             {
+              "k_str": "1,660.0",
+              "c_str": "$38.2K",
+              "p_str": "-$45",
+              "net_str": "$38.2K",
+              "oi_str": "2,549"
+            },
+            {
+              "k_str": "1,580.0",
+              "c_str": "$69.8K",
+              "p_str": "-$31.7K",
+              "net_str": "$38.1K",
+              "oi_str": "605"
+            },
+            {
               "k_str": "1,620.0",
-              "c_str": "$119.3K",
-              "p_str": "-$55.1K",
-              "net_str": "$64.2K",
+              "c_str": "$63.4K",
+              "p_str": "-$29.1K",
+              "net_str": "$34.3K",
               "oi_str": "1,902"
             },
             {
               "k_str": "1,680.0",
-              "c_str": "$52.5K",
+              "c_str": "$31.3K",
               "p_str": "$0",
-              "net_str": "$52.5K",
+              "net_str": "$31.3K",
               "oi_str": "2,654"
-            },
-            {
-              "k_str": "1,580.0",
-              "c_str": "$95.5K",
-              "p_str": "-$43.3K",
-              "net_str": "$52.2K",
-              "oi_str": "605"
-            },
-            {
-              "k_str": "1,560.0",
-              "c_str": "$72.7K",
-              "p_str": "-$101.4K",
-              "net_str": "-$28.7K",
-              "oi_str": "721"
-            },
-            {
-              "k_str": "1,600.0",
-              "c_str": "$50.7K",
-              "p_str": "-$74.9K",
-              "net_str": "-$24.2K",
-              "oi_str": "784"
             },
             {
               "k_str": "1,500.0",
               "c_str": "$0",
-              "p_str": "-$21.2K",
-              "net_str": "-$21.2K",
+              "p_str": "-$28.4K",
+              "net_str": "-$28.4K",
               "oi_str": "235"
             },
             {
-              "k_str": "1,640.0",
-              "c_str": "$21.1K",
-              "p_str": "-$7.0K",
-              "net_str": "$14.1K",
-              "oi_str": "539"
+              "k_str": "1,560.0",
+              "c_str": "$68.8K",
+              "p_str": "-$96.3K",
+              "net_str": "-$27.6K",
+              "oi_str": "723"
+            },
+            {
+              "k_str": "1,600.0",
+              "c_str": "$30.4K",
+              "p_str": "-$44.6K",
+              "net_str": "-$14.3K",
+              "oi_str": "784"
+            },
+            {
+              "k_str": "1,450.0",
+              "c_str": "$0",
+              "p_str": "-$11.5K",
+              "net_str": "-$11.5K",
+              "oi_str": "232"
             }
           ],
           "expiries": [
             {
               "exp": "2027-01-02",
-              "gex_str": "$7.1K",
-              "oi_str": "14,026",
+              "gex_str": "-$146.4K",
+              "oi_str": "14,036",
               "share_str": "100%"
             }
           ],
-          "_spot": 1562.29,
-          "_flip": 1561.6703407542677,
-          "_cw": 1620.0,
+          "_spot": 1545.44,
+          "_flip": 1560.570939802028,
+          "_cw": 1580.0,
           "_pw": 1540.0,
-          "_net_gex": 7078.816263371672,
-          "_pc": 2.0234964431989653,
-          "_oi": 14026.0,
+          "_net_gex": -146418.2996661495,
+          "_pc": 2.023696682464455,
+          "_oi": 14036.0,
           "_readout": [
-            "Price is sitting ON the flip: dealer hedging flow ≈ 0 — this is the maximum-uncertainty point where breakouts initiate. First sustained move away from the flip picks the regime.",
+            "Dealers are SHORT gamma (price below flip): they BUY rallies and SELL dips → price is ACCELERATED. Expect runs THROUGH the walls, stop-hunts and trend continuation until the flip is reclaimed.",
             "0DTE window: this gamma DECAYS to zero at expiry — strongest at the open, gone by the close (charm). Levels move fast; re-check every hour.",
-            "Flip (zero-gamma): 1,561.7 — 0.04% below spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 1,620.0 (+3.69%): biggest dealer call gamma — dealers SELL into strength here → reversal / pin zone.",
-            "Put wall 1,540.0 (-1.43%): biggest dealer put gamma — dealers BUY into weakness here → bounce / pin zone.",
-            "→ Nearest dealer intervention zone: PUT WALL at 1,540.0 (-1.43%)."
+            "Flip (zero-gamma): 1,560.6 — 0.98% above spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 1,580.0 (+2.24%): biggest dealer call gamma — dealers' hedging ADDS to upside → breakout fuel.",
+            "Put wall 1,540.0 (-0.35%): biggest dealer put gamma — dealers' hedging ADDS to downside → acceleration lower.",
+            "→ Nearest dealer intervention zone: PUT WALL at 1,540.0 (-0.35%)."
           ],
           "_top": [
             [
               1540.0,
-              48947.21876556093,
-              -129721.22298529225,
-              -80774.00421973132,
+              57236.884257288344,
+              -151457.60141928607,
+              -94220.71716199773,
               948.0
-            ],
-            [
-              1660.0,
-              76038.03310116603,
-              -89.59705392910374,
-              75948.43604723693,
-              2549.0
             ],
             [
               1520.0,
               0.0,
-              -68772.99812027728,
-              -68772.99812027728,
+              -88397.21423657471,
+              -88397.21423657471,
               523.0
             ],
             [
+              1660.0,
+              38243.783842215234,
+              -45.06337451949948,
+              38198.72046769573,
+              2549.0
+            ],
+            [
+              1580.0,
+              69798.4861400163,
+              -31704.29367575588,
+              38094.19246426043,
+              605.0
+            ],
+            [
               1620.0,
-              119294.83942536257,
-              -55081.73628193312,
-              64213.10314342946,
+              63392.92335143967,
+              -29068.03738338106,
+              34324.88596805861,
               1902.0
             ],
             [
               1680.0,
-              52521.15969440042,
+              31276.677625568344,
               0.0,
-              52521.15969440042,
+              31276.677625568344,
               2654.0
-            ],
-            [
-              1580.0,
-              95537.11866311378,
-              -43343.04528985062,
-              52194.07337326316,
-              605.0
-            ],
-            [
-              1560.0,
-              72721.11914258591,
-              -101440.17813142829,
-              -28719.05898884237,
-              721.0
-            ],
-            [
-              1600.0,
-              50678.8632965939,
-              -74894.6563350946,
-              -24215.79303850069,
-              784.0
             ],
             [
               1500.0,
               0.0,
-              -21225.52323146745,
-              -21225.52323146745,
+              -28414.889831377444,
+              -28414.889831377444,
               235.0
             ],
             [
-              1640.0,
-              21107.630111660503,
-              -7017.872187702038,
-              14089.757923958465,
-              539.0
+              1560.0,
+              68764.45368392684,
+              -96348.44100780984,
+              -27583.987323883004,
+              723.0
+            ],
+            [
+              1600.0,
+              30368.04563663152,
+              -44645.39057318407,
+              -14277.344936552552,
+              784.0
+            ],
+            [
+              1450.0,
+              0.0,
+              -11527.416916929651,
+              -11527.416916929651,
+              232.0
             ]
           ]
         },
@@ -5560,30 +5585,40 @@
           "view": "week",
           "source": "Deribit option chain (live OI + IV)",
           "unit": "USD",
-          "spot_str": "1,562.3",
+          "spot_str": "1,545.4",
           "regime": "POSITIVE",
           "regime_label": "POSITIVE · reverse",
           "flip_str": "1,539.0",
-          "flip_pct_str": "-1.49%",
+          "flip_pct_str": "-0.42%",
           "cw_str": "1,600.0",
-          "cw_pct_str": "+2.41%",
+          "cw_pct_str": "+3.53%",
           "pw_str": "1,500.0",
-          "pw_pct_str": "-3.99%",
-          "gex_str": "$651.7K",
+          "pw_pct_str": "-2.94%",
+          "gex_str": "$166.1K",
           "pc_str": "1.13",
-          "oi_str": "93,144",
+          "oi_str": "93,170",
           "readout": [
             "Dealers are LONG gamma (price above flip): they SELL rallies and BUY dips → price is DAMPENED. Expect REVERSALS at the walls and pinning — breakouts above the call wall tend to fail.",
             "Window: expiries ≤ 7 days — the fast gamma that dominates this week's price action.",
-            "Flip (zero-gamma): 1,539.0 — 1.49% below spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 1,600.0 (+2.41%): biggest dealer call gamma — dealers SELL into strength here → reversal / pin zone.",
-            "Put wall 1,500.0 (-3.99%): biggest dealer put gamma — dealers BUY into weakness here → bounce / pin zone.",
-            "→ Nearest dealer intervention zone: CALL WALL at 1,600.0 (+2.41%)."
+            "Flip (zero-gamma): 1,539.0 — 0.42% below spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 1,600.0 (+3.53%): biggest dealer call gamma — dealers SELL into strength here → reversal / pin zone.",
+            "Put wall 1,500.0 (-2.94%): biggest dealer put gamma — dealers BUY into weakness here → bounce / pin zone.",
+            "→ Nearest dealer intervention zone: PUT WALL at 1,500.0 (-2.94%)."
           ],
-          "spot_native": 1562.29,
-          "flip_native": 1538.9942699226322,
+          "spot_native": 1545.44,
+          "flip_native": 1538.9592968287213,
           "bin_step": 10.0,
           "bins": [
+            {
+              "label": "1,355",
+              "gex": 0.0,
+              "cum": 0.0
+            },
+            {
+              "label": "1,365",
+              "gex": 0.0,
+              "cum": 0.0
+            },
             {
               "label": "1,375",
               "gex": 0.0,
@@ -5601,189 +5636,184 @@
             },
             {
               "label": "1,405",
-              "gex": -266255.86136760033,
-              "cum": -266255.86136760033
+              "gex": -305509.28156569187,
+              "cum": -305509.28156569187
             },
             {
               "label": "1,415",
               "gex": 0.0,
-              "cum": -266255.86136760033
+              "cum": -305509.28156569187
             },
             {
               "label": "1,425",
-              "gex": -6286.900000229146,
-              "cum": -272542.76136782946
+              "gex": -8115.412555942079,
+              "cum": -313624.69412163395
             },
             {
               "label": "1,435",
               "gex": 0.0,
-              "cum": -272542.76136782946
+              "cum": -313624.69412163395
             },
             {
               "label": "1,445",
-              "gex": -9765.639149872704,
-              "cum": -282308.40051770216
+              "gex": -12768.243217813517,
+              "cum": -326392.93733944744
             },
             {
               "label": "1,455",
-              "gex": -118427.0928660796,
-              "cum": -400735.49338378175
+              "gex": -130882.24917471512,
+              "cum": -457275.1865141626
             },
             {
               "label": "1,465",
-              "gex": -489.2750117124015,
-              "cum": -401224.76839549415
+              "gex": -708.6576588791596,
+              "cum": -457983.84417304175
             },
             {
               "label": "1,475",
               "gex": 0.0,
-              "cum": -401224.76839549415
+              "cum": -457983.84417304175
             },
             {
               "label": "1,485",
-              "gex": -3189.0881726729203,
-              "cum": -404413.85656816704
+              "gex": -4155.794106854328,
+              "cum": -462139.63827989605
             },
             {
               "label": "1,495",
               "gex": 0.0,
-              "cum": -404413.85656816704
+              "cum": -462139.63827989605
             },
             {
               "label": "1,505",
-              "gex": -230730.26095428105,
-              "cum": -635144.1175224481
+              "gex": -257424.3833085373,
+              "cum": -719564.0215884333
             },
             {
               "label": "1,515",
               "gex": 0.0,
-              "cum": -635144.1175224481
+              "cum": -719564.0215884333
             },
             {
               "label": "1,525",
-              "gex": -99172.34328152014,
-              "cum": -734316.4608039682
+              "gex": -121977.33084047642,
+              "cum": -841541.3524289097
             },
             {
               "label": "1,535",
               "gex": 0.0,
-              "cum": -734316.4608039682
+              "cum": -841541.3524289097
             },
             {
               "label": "1,545",
-              "gex": -91108.14009689493,
-              "cum": -825424.6009008632
+              "gex": -105128.5221117054,
+              "cum": -946669.8745406151
             },
             {
               "label": "1,555",
-              "gex": -7967.209823112708,
-              "cum": -833391.8107239759
+              "gex": -8407.867973661736,
+              "cum": -955077.7425142769
             },
             {
               "label": "1,565",
-              "gex": -209792.47391523654,
-              "cum": -1043184.2846392124
+              "gex": -204673.62479497728,
+              "cum": -1159751.3673092541
             },
             {
               "label": "1,575",
               "gex": 0.0,
-              "cum": -1043184.2846392124
+              "cum": -1159751.3673092541
             },
             {
               "label": "1,585",
-              "gex": 31890.987122058235,
-              "cum": -1011293.2975171541
+              "gex": 19928.269206036523,
+              "cum": -1139823.0981032175
             },
             {
               "label": "1,595",
               "gex": 0.0,
-              "cum": -1011293.2975171541
+              "cum": -1139823.0981032175
             },
             {
               "label": "1,605",
-              "gex": 373519.4051824858,
-              "cum": -637773.8923346683
+              "gex": 351315.1320769637,
+              "cum": -788507.9660262538
             },
             {
               "label": "1,615",
               "gex": 0.0,
-              "cum": -637773.8923346683
+              "cum": -788507.9660262538
             },
             {
               "label": "1,625",
-              "gex": 61603.980837448165,
-              "cum": -576169.9114972202
+              "gex": 32151.589121038865,
+              "cum": -756356.3769052149
             },
             {
               "label": "1,635",
               "gex": 0.0,
-              "cum": -576169.9114972202
+              "cum": -756356.3769052149
             },
             {
               "label": "1,645",
-              "gex": 512212.2598857837,
-              "cum": -63957.65161143645
+              "gex": 400407.47424317704,
+              "cum": -355948.9026620378
             },
             {
               "label": "1,655",
-              "gex": 157954.7053358109,
-              "cum": 93997.05372437445
+              "gex": 140473.3367014337,
+              "cum": -215475.56596060412
             },
             {
               "label": "1,665",
-              "gex": 186149.40212092432,
-              "cum": 280146.45584529877
+              "gex": 118835.7568289717,
+              "cum": -96639.80913163241
             },
             {
               "label": "1,675",
               "gex": 0.0,
-              "cum": 280146.45584529877
+              "cum": -96639.80913163241
             },
             {
               "label": "1,685",
-              "gex": 62144.16544726276,
-              "cum": 342290.6212925615
+              "gex": 38440.93766510745,
+              "cum": -58198.871466524964
             },
             {
               "label": "1,695",
               "gex": 0.0,
-              "cum": 342290.6212925615
+              "cum": -58198.871466524964
             },
             {
               "label": "1,705",
-              "gex": 240613.7377901331,
-              "cum": 582904.3590826946
+              "gex": 204454.20633452048,
+              "cum": 146255.33486799552
             },
             {
               "label": "1,715",
               "gex": 0.0,
-              "cum": 582904.3590826946
+              "cum": 146255.33486799552
             },
             {
               "label": "1,725",
-              "gex": 6862.443825626717,
-              "cum": 589766.8029083214
+              "gex": 4962.14099974206,
+              "cum": 151217.47586773758
             },
             {
               "label": "1,735",
               "gex": 0.0,
-              "cum": 589766.8029083214
-            },
-            {
-              "label": "1,745",
-              "gex": 53.16840477029413,
-              "cum": 589819.9713130917
+              "cum": 151217.47586773758
             }
           ],
           "vlines": [
             {
-              "v": 1562.29,
+              "v": 1545.44,
               "color": "#ffffff",
-              "label": "SPOT 1,562.3",
+              "label": "SPOT 1,545.4",
               "dash": []
             },
             {
-              "v": 1538.9942699226322,
+              "v": 1538.9592968287213,
               "color": "#ff9800",
               "label": "FLIP 1,539.0",
               "dash": [
@@ -5813,192 +5843,192 @@
           "top_strikes": [
             {
               "k_str": "1,640.0",
-              "c_str": "$529.7K",
-              "p_str": "-$17.5K",
-              "net_str": "$512.2K",
-              "oi_str": "7,100"
+              "c_str": "$412.0K",
+              "p_str": "-$11.6K",
+              "net_str": "$400.4K",
+              "oi_str": "7,105"
             },
             {
               "k_str": "1,600.0",
-              "c_str": "$561.1K",
-              "p_str": "-$187.6K",
-              "net_str": "$373.5K",
+              "c_str": "$497.1K",
+              "p_str": "-$145.8K",
+              "net_str": "$351.3K",
               "oi_str": "7,992"
             },
             {
               "k_str": "1,400.0",
-              "c_str": "$15.0K",
-              "p_str": "-$281.2K",
-              "net_str": "-$266.3K",
+              "c_str": "$16.8K",
+              "p_str": "-$322.3K",
+              "net_str": "-$305.5K",
               "oi_str": "10,051"
             },
             {
-              "k_str": "1,700.0",
-              "c_str": "$244.5K",
-              "p_str": "-$3.8K",
-              "net_str": "$240.6K",
-              "oi_str": "5,696"
-            },
-            {
               "k_str": "1,500.0",
-              "c_str": "$92.1K",
-              "p_str": "-$322.8K",
-              "net_str": "-$230.7K",
-              "oi_str": "6,243"
+              "c_str": "$96.6K",
+              "p_str": "-$354.0K",
+              "net_str": "-$257.4K",
+              "oi_str": "6,258"
             },
             {
               "k_str": "1,560.0",
-              "c_str": "$87.2K",
-              "p_str": "-$297.0K",
-              "net_str": "-$209.8K",
-              "oi_str": "2,289"
+              "c_str": "$83.0K",
+              "p_str": "-$287.6K",
+              "net_str": "-$204.7K",
+              "oi_str": "2,291"
             },
             {
-              "k_str": "1,660.0",
-              "c_str": "$187.6K",
-              "p_str": "-$1.5K",
-              "net_str": "$186.1K",
-              "oi_str": "4,489"
+              "k_str": "1,700.0",
+              "c_str": "$207.8K",
+              "p_str": "-$3.3K",
+              "net_str": "$204.5K",
+              "oi_str": "5,696"
             },
             {
               "k_str": "1,650.0",
-              "c_str": "$216.5K",
-              "p_str": "-$58.5K",
-              "net_str": "$158.0K",
-              "oi_str": "4,525"
+              "c_str": "$192.9K",
+              "p_str": "-$52.5K",
+              "net_str": "$140.5K",
+              "oi_str": "4,527"
             },
             {
               "k_str": "1,450.0",
-              "c_str": "$18.2K",
-              "p_str": "-$136.7K",
-              "net_str": "-$118.4K",
-              "oi_str": "3,381"
+              "c_str": "$19.9K",
+              "p_str": "-$150.7K",
+              "net_str": "-$130.9K",
+              "oi_str": "3,378"
             },
             {
               "k_str": "1,520.0",
               "c_str": "$0",
-              "p_str": "-$99.2K",
-              "net_str": "-$99.2K",
+              "p_str": "-$122.0K",
+              "net_str": "-$122.0K",
               "oi_str": "824"
+            },
+            {
+              "k_str": "1,660.0",
+              "c_str": "$119.9K",
+              "p_str": "-$1.1K",
+              "net_str": "$118.8K",
+              "oi_str": "4,489"
             }
           ],
           "expiries": [
             {
               "exp": "2027-01-02",
-              "gex_str": "$7.1K",
-              "oi_str": "14,026",
-              "share_str": "1%"
+              "gex_str": "-$146.4K",
+              "oi_str": "14,036",
+              "share_str": "32%"
             },
             {
               "exp": "2027-01-03",
-              "gex_str": "$70.3K",
-              "oi_str": "7,362",
-              "share_str": "11%"
+              "gex_str": "$2.3K",
+              "oi_str": "7,366",
+              "share_str": "0%"
             },
             {
               "exp": "2027-01-04",
-              "gex_str": "$327.1K",
+              "gex_str": "$201.5K",
               "oi_str": "12,231",
-              "share_str": "50%"
+              "share_str": "44%"
             },
             {
               "exp": "2027-01-05",
-              "gex_str": "$16.5K",
+              "gex_str": "$14.3K",
               "oi_str": "391",
               "share_str": "3%"
             },
             {
               "exp": "2027-01-08",
-              "gex_str": "$230.7K",
-              "oi_str": "59,134",
-              "share_str": "35%"
+              "gex_str": "$94.4K",
+              "oi_str": "59,146",
+              "share_str": "21%"
             }
           ],
-          "_spot": 1562.29,
-          "_flip": 1538.9942699226322,
+          "_spot": 1545.44,
+          "_flip": 1538.9592968287213,
           "_cw": 1600.0,
           "_pw": 1500.0,
-          "_net_gex": 651692.7240351777,
-          "_pc": 1.1259443544153562,
-          "_oi": 93144.0,
+          "_net_gex": 166139.20855075488,
+          "_pc": 1.1258099844848042,
+          "_oi": 93170.0,
           "_readout": [
             "Dealers are LONG gamma (price above flip): they SELL rallies and BUY dips → price is DAMPENED. Expect REVERSALS at the walls and pinning — breakouts above the call wall tend to fail.",
             "Window: expiries ≤ 7 days — the fast gamma that dominates this week's price action.",
-            "Flip (zero-gamma): 1,539.0 — 1.49% below spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
-            "Call wall 1,600.0 (+2.41%): biggest dealer call gamma — dealers SELL into strength here → reversal / pin zone.",
-            "Put wall 1,500.0 (-3.99%): biggest dealer put gamma — dealers BUY into weakness here → bounce / pin zone.",
-            "→ Nearest dealer intervention zone: CALL WALL at 1,600.0 (+2.41%)."
+            "Flip (zero-gamma): 1,539.0 — 0.42% below spot. Crossing it switches dealers between reverse-mode and accelerate-mode.",
+            "Call wall 1,600.0 (+3.53%): biggest dealer call gamma — dealers SELL into strength here → reversal / pin zone.",
+            "Put wall 1,500.0 (-2.94%): biggest dealer put gamma — dealers BUY into weakness here → bounce / pin zone.",
+            "→ Nearest dealer intervention zone: PUT WALL at 1,500.0 (-2.94%)."
           ],
           "_top": [
             [
               1640.0,
-              529663.258439144,
-              -17450.99855336028,
-              512212.2598857837,
-              7100.0
+              412015.71313990036,
+              -11608.23889672327,
+              400407.47424317704,
+              7105.0
             ],
             [
               1600.0,
-              561140.3175396172,
-              -187620.91235713137,
-              373519.4051824858,
+              497132.691344553,
+              -145817.55926758927,
+              351315.1320769637,
               7992.0
             ],
             [
               1400.0,
-              14991.805747752594,
-              -281247.66711535293,
-              -266255.86136760033,
+              16768.628591666933,
+              -322277.9101573588,
+              -305509.28156569187,
               10051.0
             ],
             [
-              1700.0,
-              244463.17834671284,
-              -3849.440556579723,
-              240613.7377901331,
-              5696.0
-            ],
-            [
               1500.0,
-              92112.36461439879,
-              -322842.6255686799,
-              -230730.26095428105,
-              6243.0
+              96581.30465358663,
+              -354005.68796212395,
+              -257424.3833085373,
+              6258.0
             ],
             [
               1560.0,
-              87185.5751786032,
-              -296978.04909383977,
-              -209792.47391523654,
-              2289.0
+              82957.44277995203,
+              -287631.06757492933,
+              -204673.62479497728,
+              2291.0
             ],
             [
-              1660.0,
-              187638.05689002178,
-              -1488.6547690974344,
-              186149.40212092432,
-              4489.0
+              1700.0,
+              207767.14722668193,
+              -3312.940892161455,
+              204454.20633452048,
+              5696.0
             ],
             [
               1650.0,
-              216457.75072403302,
-              -58503.04538822212,
-              157954.7053358109,
-              4525.0
+              192947.92758679835,
+              -52474.59088536467,
+              140473.3367014337,
+              4527.0
             ],
             [
               1450.0,
-              18242.541569619512,
-              -136669.63443569912,
-              -118427.0928660796,
-              3381.0
+              19866.703638021503,
+              -150748.95281273662,
+              -130882.24917471512,
+              3378.0
             ],
             [
               1520.0,
               0.0,
-              -99172.34328152014,
-              -99172.34328152014,
+              -121977.33084047642,
+              -121977.33084047642,
               824.0
+            ],
+            [
+              1660.0,
+              119933.25648185326,
+              -1097.4996528815743,
+              118835.7568289717,
+              4489.0
             ]
           ]
         }
